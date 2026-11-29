@@ -1,25 +1,26 @@
 [
   {
-    "qid": "Q742634",
-    "slug": "wikidata-q742634",
-    "name": "Augusto Righi",
-    "birth_date": "1850-08-27",
-    "born": "1850",
-    "died": "1920",
-    "dates": "1850\u20131920",
+    "qid": "Q57564",
+    "slug": "wikidata-q57564",
+    "name": "Carl David Tolm\u00e9 Runge",
+    "birth_date": "1856-08-30",
+    "born": "1856",
+    "died": "1927",
+    "dates": "1856\u20131927",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Augusto%20Righi.jpg",
-    "bio": "Italian physicist (1850-1920)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Voit%20202%20Karl%20Runge.jpg",
+    "bio": "German mathematician and physicist (1856\u20131927)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Augusto_Righi"
+        "url": "https://en.wikipedia.org/wiki/Carl_Runge"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q742634"
+        "url": "http://www.wikidata.org/entity/Q57564"
       }
-    ]
+    ],
+    "contribution": "Notable work includes Schumann\u2013Runge bands."
   },
   {
     "qid": "Q28937",
@@ -42,118 +43,7 @@
         "url": "http://www.wikidata.org/entity/Q28937"
       }
     ],
-    "contribution": "Notable work includes Clairaut's theorem."
-  },
-  {
-    "qid": "Q73011",
-    "slug": "wikidata-q73011",
-    "name": "Johann Gottlieb N\u00f6rremberg",
-    "birth_date": "1787-08-11",
-    "born": "1787",
-    "died": "1862",
-    "dates": "1787\u20131862",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Gottlieb%20N%C3%B6rrenberg%20-%20Kauernde%20Aphrodite%20%28Daguerreotypie%201839%29.jpg",
-    "bio": "German physicist (1787-1862)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_N%C3%B6rrenberg"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q73011"
-      }
-    ]
-  },
-  {
-    "qid": "Q57564",
-    "slug": "wikidata-q57564",
-    "name": "Carl David Tolm\u00e9 Runge",
-    "birth_date": "1856-08-30",
-    "born": "1856",
-    "died": "1927",
-    "dates": "1856\u20131927",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Voit%20202%20Karl%20Runge.jpg",
-    "bio": "German mathematician and physicist (1856\u20131927)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Carl_Runge"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q57564"
-      }
-    ],
-    "contribution": "Notable work includes Laplace\u2013Runge\u2013Lenz vector."
-  },
-  {
-    "qid": "Q71220",
-    "slug": "wikidata-q71220",
-    "name": "Herwig Schopper",
-    "birth_date": "1924-02-28",
-    "born": "1924",
-    "died": "2025",
-    "dates": "1924\u20132025",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Herwig%20Schopper.jpg",
-    "bio": "German experimental physicist (1924\u20132025)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Herwig_Schopper"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q71220"
-      }
-    ]
-  },
-  {
-    "qid": "Q73058",
-    "slug": "wikidata-q73058",
-    "name": "Willard Boyle",
-    "birth_date": "1924-08-19",
-    "born": "1924",
-    "died": "2011",
-    "dates": "1924\u20132011",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%202009-Press%20Conference%20KVA-23.jpg",
-    "bio": "Canadian physicist and inventor (1924\u20132011)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Willard_Boyle"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q73058"
-      }
-    ]
-  },
-  {
-    "qid": "Q73060",
-    "slug": "wikidata-q73060",
-    "name": "Wilhelm Hallwachs",
-    "birth_date": "1859-07-09",
-    "born": "1859",
-    "died": "1922",
-    "dates": "1859\u20131922",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Sterl%20-%20Wilhelm%20Hallwachs%201907.jpg",
-    "bio": "physicist, photoelectric effect (1859-1922)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Wilhelm_Hallwachs"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q73060"
-      }
-    ]
+    "contribution": "Notable work includes Recherches sur diff\u00e9rents points importants du syst\u00e8me du Monde."
   },
   {
     "qid": "Q63864",
@@ -178,26 +68,49 @@
     ]
   },
   {
-    "qid": "Q73167",
-    "slug": "wikidata-q73167",
-    "name": "Karl Emil von Schafh\u00e4utl",
-    "birth_date": "1803-02-16",
-    "born": "1803",
-    "died": "1890",
-    "dates": "1803\u20131890",
+    "qid": "Q71013",
+    "slug": "wikidata-q71013",
+    "name": "Theodor W. H\u00e4nsch",
+    "birth_date": "1941-10-30",
+    "born": "1941",
+    "died": "",
+    "dates": "1941",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Emil%20von%20Schafh%C3%A4utl%20-%20Wissenschaftler.jpg",
-    "bio": "German physicist, geologist, librarian and musicologist (1803-1890)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Theodor%20W%20Haensch.jpg",
+    "bio": "German physicist and nobel laureate (born 1941)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Karl_Emil_von_Schafh%C3%A4utl"
+        "url": "https://en.wikipedia.org/wiki/Theodor_W._H%C3%A4nsch"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q73167"
+        "url": "http://www.wikidata.org/entity/Q71013"
       }
     ]
+  },
+  {
+    "qid": "Q60024",
+    "slug": "wikidata-q60024",
+    "name": "Hermann von Helmholtz",
+    "birth_date": "1821-08-31",
+    "born": "1821",
+    "died": "1894",
+    "dates": "1821\u20131894",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20von%20Helmholtz.jpg",
+    "bio": "German physicist and physiologist (1821-1894)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Hermann_von_Helmholtz"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q60024"
+      }
+    ],
+    "contribution": "Notable work includes specific Helmholtz energy."
   },
   {
     "qid": "Q58868",
@@ -222,24 +135,24 @@
     ]
   },
   {
-    "qid": "Q72852",
-    "slug": "wikidata-q72852",
-    "name": "Eugen von Lommel",
-    "birth_date": "1837-03-19",
-    "born": "1837",
-    "died": "1899",
-    "dates": "1837\u20131899",
+    "qid": "Q68556",
+    "slug": "wikidata-q68556",
+    "name": "Heinrich Kayser",
+    "birth_date": "1853-03-16",
+    "born": "1853",
+    "died": "1910",
+    "dates": "1853\u20131910",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eugen%20von%20Lommel%201900%20Jahresbericht%20der%20Deutschen%20Mathematiker-Vereinigung.png",
-    "bio": "German physicist (1837-1899)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Kayser.jpg",
+    "bio": "German physicist (1853\u20131940)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Eugen_von_Lommel"
+        "url": "https://en.wikipedia.org/wiki/Heinrich_Kayser"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q72852"
+        "url": "http://www.wikidata.org/entity/Q68556"
       }
     ]
   },
@@ -289,6 +202,29 @@
     ]
   },
   {
+    "qid": "Q438769",
+    "slug": "wikidata-q438769",
+    "name": "Louis Paul Cailletet",
+    "birth_date": "1832-09-21",
+    "born": "1832",
+    "died": "1913",
+    "dates": "1832\u20131913",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cailletet%20Louis%20Paul.jpg",
+    "bio": "French physicist (1832\u20131913)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Louis_Paul_Cailletet"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q438769"
+      }
+    ],
+    "contribution": "Notable work includes cryogenics."
+  },
+  {
     "qid": "Q57561",
     "slug": "wikidata-q57561",
     "name": "Julius Pl\u00fccker",
@@ -334,50 +270,6 @@
     ]
   },
   {
-    "qid": "Q73170",
-    "slug": "wikidata-q73170",
-    "name": "Hans Geitel",
-    "birth_date": "1855-07-16",
-    "born": "1855",
-    "died": "1923",
-    "dates": "1855\u20131923",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Geitel%20Hans-Friedrich%20Wolfenb%C3%BCttel%20Gro%C3%9FeSchule%20%282a%29.jpg",
-    "bio": "German physicist (1855-1923)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hans_Geitel"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q73170"
-      }
-    ]
-  },
-  {
-    "qid": "Q71665",
-    "slug": "wikidata-q71665",
-    "name": "Heinz Haber",
-    "birth_date": "1913-05-15",
-    "born": "1913",
-    "died": "1990",
-    "dates": "1913\u20131990",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Haber%20Braun.jpg",
-    "bio": "German physicist (1913\u20131990)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Heinz_Haber"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q71665"
-      }
-    ]
-  },
-  {
     "qid": "Q71035",
     "slug": "wikidata-q71035",
     "name": "August Ritter",
@@ -396,6 +288,28 @@
       {
         "title": "Wikidata record",
         "url": "http://www.wikidata.org/entity/Q71035"
+      }
+    ]
+  },
+  {
+    "qid": "Q71016",
+    "slug": "wikidata-q71016",
+    "name": "Herbert Kroemer",
+    "birth_date": "1928-08-25",
+    "born": "1928",
+    "died": "2024",
+    "dates": "1928\u20132024",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Herbert%20Kroemer%20%28cropped%29.jpg",
+    "bio": "German-American physics (1928\u20132024)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Herbert_Kroemer"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q71016"
       }
     ]
   },
@@ -467,28 +381,6 @@
     ]
   },
   {
-    "qid": "Q71574",
-    "slug": "wikidata-q71574",
-    "name": "Paul Richard Heinrich Blasius",
-    "birth_date": "1883-08-09",
-    "born": "1883",
-    "died": "1970",
-    "dates": "1883\u20131970",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Blasius.%20Fr%C3%BChe%20Zeit%20an%20der%20Ingenieurschule.png",
-    "bio": "German physicist (1883\u20131970)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Paul_Richard_Heinrich_Blasius"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q71574"
-      }
-    ]
-  },
-  {
     "qid": "Q73479",
     "slug": "wikidata-q73479",
     "name": "Arthur von Oettingen",
@@ -507,72 +399,6 @@
       {
         "title": "Wikidata record",
         "url": "http://www.wikidata.org/entity/Q73479"
-      }
-    ]
-  },
-  {
-    "qid": "Q74345",
-    "slug": "wikidata-q74345",
-    "name": "Daniel Gralath",
-    "birth_date": "1708-05-30",
-    "born": "1708",
-    "died": "1767",
-    "dates": "1708\u20131767",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Gralath.jpg",
-    "bio": "18th century physicist and mayor of Gdansk",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Daniel_Gralath"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q74345"
-      }
-    ]
-  },
-  {
-    "qid": "Q64631",
-    "slug": "wikidata-q64631",
-    "name": "Orazio Svelto",
-    "birth_date": "1936-02-21",
-    "born": "1936",
-    "died": "2026",
-    "dates": "1936\u20132026",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fotografia%20Orazio%20Svelto%20DSC02661.jpg",
-    "bio": "Italian engineer and physicist (1936-2026)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Orazio_Svelto"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q64631"
-      }
-    ]
-  },
-  {
-    "qid": "Q36067",
-    "slug": "wikidata-q36067",
-    "name": "Hermann Haken",
-    "birth_date": "1927-07-12",
-    "born": "1927",
-    "died": "2024",
-    "dates": "1927\u20132024",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Haken%2C%20Pour%20le%20Merite%202014.jpg",
-    "bio": "German physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hermann_Haken"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q36067"
       }
     ]
   },
@@ -599,6 +425,51 @@
     ]
   },
   {
+    "qid": "Q68976",
+    "slug": "wikidata-q68976",
+    "name": "Christian Gottlieb Kratzenstein",
+    "birth_date": "1723-01-30",
+    "born": "1723",
+    "died": "1795",
+    "dates": "1723\u20131795",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Gottlieb%20Kratzenstein.jpg",
+    "bio": "German physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Christian_Gottlieb_Kratzenstein"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q68976"
+      }
+    ]
+  },
+  {
+    "qid": "Q71023",
+    "slug": "wikidata-q71023",
+    "name": "Alfred Kastler",
+    "birth_date": "1902-05-03",
+    "born": "1902",
+    "died": "1984",
+    "dates": "1902\u20131984",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kastler.jpg",
+    "bio": "French physicist (1902\u20131984)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Kastler"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q71023"
+      }
+    ],
+    "contribution": "Notable work includes Nuclear acoustic resonance."
+  },
+  {
     "qid": "Q57475",
     "slug": "wikidata-q57475",
     "name": "Klaus Fuchs",
@@ -617,28 +488,6 @@
       {
         "title": "Wikidata record",
         "url": "http://www.wikidata.org/entity/Q57475"
-      }
-    ]
-  },
-  {
-    "qid": "Q64550",
-    "slug": "wikidata-q64550",
-    "name": "Walter M. Elsasser",
-    "birth_date": "1904-03-20",
-    "born": "1904",
-    "died": "1991",
-    "dates": "1904\u20131991",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Waltermelsasser.jpg",
-    "bio": "German-American physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Walter_M._Elsasser"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q64550"
       }
     ]
   },
@@ -687,6 +536,844 @@
     ]
   },
   {
+    "qid": "Q71024",
+    "slug": "wikidata-q71024",
+    "name": "Klaus von Klitzing",
+    "birth_date": "1943-06-28",
+    "born": "1943",
+    "died": "",
+    "dates": "1943",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Klaus%20von%20Klitzing%202015.jpg",
+    "bio": "German physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Klaus_von_Klitzing"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q71024"
+      }
+    ]
+  },
+  {
+    "qid": "Q71022",
+    "slug": "wikidata-q71022",
+    "name": "Ernst Ruska",
+    "birth_date": "1906-12-25",
+    "born": "1906",
+    "died": "1988",
+    "dates": "1906\u20131988",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Ruska%20Electron%20Microscope%20-%20Deutsches%20Museum%20-%20Munich-edit.jpg",
+    "bio": "German physicist (1906\u20131988)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Ernst_Ruska"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q71022"
+      }
+    ]
+  },
+  {
+    "qid": "Q438967",
+    "slug": "wikidata-q438967",
+    "name": "Berni Alder",
+    "birth_date": "1925-09-09",
+    "born": "1925",
+    "died": "2020",
+    "dates": "1925\u20132020",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Berni%20Alder.jpg",
+    "bio": "American physicist (1925\u20132020)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Berni_Alder"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q438967"
+      }
+    ]
+  },
+  {
+    "qid": "Q71015",
+    "slug": "wikidata-q71015",
+    "name": "Horst Ludwig St\u00f6rmer",
+    "birth_date": "1949-04-06",
+    "born": "1949",
+    "died": "",
+    "dates": "1949",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Horst%20St%C3%B6rmer.jpg",
+    "bio": "German physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Horst_Ludwig_St%C3%B6rmer"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q71015"
+      }
+    ]
+  },
+  {
+    "qid": "Q65705",
+    "slug": "wikidata-q65705",
+    "name": "Albert Betz",
+    "birth_date": "1885-12-25",
+    "born": "1885",
+    "died": "1968",
+    "dates": "1885\u20131968",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Betz.jpg",
+    "bio": "German physicist (1885\u20131968)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Albert_Betz"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q65705"
+      }
+    ]
+  },
+  {
+    "qid": "Q73167",
+    "slug": "wikidata-q73167",
+    "name": "Karl Emil von Schafh\u00e4utl",
+    "birth_date": "1803-02-16",
+    "born": "1803",
+    "died": "1890",
+    "dates": "1803\u20131890",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Emil%20von%20Schafh%C3%A4utl%20-%20Wissenschaftler.jpg",
+    "bio": "German physicist, geologist, librarian and musicologist (1803-1890)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Karl_Emil_von_Schafh%C3%A4utl"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q73167"
+      }
+    ]
+  },
+  {
+    "qid": "Q72852",
+    "slug": "wikidata-q72852",
+    "name": "Eugen von Lommel",
+    "birth_date": "1837-03-19",
+    "born": "1837",
+    "died": "1899",
+    "dates": "1837\u20131899",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eugen%20von%20Lommel%201900%20Jahresbericht%20der%20Deutschen%20Mathematiker-Vereinigung.png",
+    "bio": "German physicist (1837-1899)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Eugen_von_Lommel"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q72852"
+      }
+    ]
+  },
+  {
+    "qid": "Q66885",
+    "slug": "wikidata-q66885",
+    "name": "Otto Lummer",
+    "birth_date": "1860-07-17",
+    "born": "1860",
+    "died": "1925",
+    "dates": "1860\u20131925",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Foto%2C%20Portr%C3%A4t%2C%20Otto%20Richard%20Lummer%20-%20Humboldt-Universit%C3%A4t%20zu%20Berlin.png",
+    "bio": "German physicist (1860\u20131925)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Otto_Lummer"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q66885"
+      }
+    ]
+  },
+  {
+    "qid": "Q60052",
+    "slug": "wikidata-q60052",
+    "name": "Gustav Kirchhoff",
+    "birth_date": "1824-03-12",
+    "born": "1824",
+    "died": "1887",
+    "dates": "1824\u20131887",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Robert%20Kirchhoff.jpg",
+    "bio": "German physicist (1824\u20131887)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Kirchhoff"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q60052"
+      }
+    ]
+  },
+  {
+    "qid": "Q67765",
+    "slug": "wikidata-q67765",
+    "name": "Manuel Cardona Castro",
+    "birth_date": "1934-09-07",
+    "born": "1934",
+    "died": "2014",
+    "dates": "1934\u20132014",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Manuel%20Cardona.jpg",
+    "bio": "Spanish physicist (1934\u20132014)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Manuel_Cardona"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q67765"
+      }
+    ]
+  },
+  {
+    "qid": "Q69412",
+    "slug": "wikidata-q69412",
+    "name": "Rolf Landauer",
+    "birth_date": "1927-02-04",
+    "born": "1927",
+    "died": "1999",
+    "dates": "1927\u20131999",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rolf%20Landauer.jpg",
+    "bio": "American-German physicist, engineer (1927-1999)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Rolf_Landauer"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q69412"
+      }
+    ]
+  },
+  {
+    "qid": "Q67020",
+    "slug": "wikidata-q67020",
+    "name": "Gustav Mie",
+    "birth_date": "1868-09-29",
+    "born": "1868",
+    "died": "1957",
+    "dates": "1868\u20131957",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/GustavMie.gif",
+    "bio": "German physicist (1868-1957)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Mie"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q67020"
+      }
+    ]
+  },
+  {
+    "qid": "Q68488",
+    "slug": "wikidata-q68488",
+    "name": "G\u00fcnther Landgraf",
+    "birth_date": "1928-09-14",
+    "born": "1928",
+    "died": "2006",
+    "dates": "1928\u20132006",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guenther%20Landgraf.jpg",
+    "bio": "German physicist (1928\u20132006)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/G%C3%BCnther_Landgraf"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q68488"
+      }
+    ]
+  },
+  {
+    "qid": "Q441192",
+    "slug": "wikidata-q441192",
+    "name": "Edward Arthur Milne",
+    "birth_date": "1896-02-14",
+    "born": "1896",
+    "died": "1950",
+    "dates": "1896\u20131950",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Arthur%20Milne-%281917%29.jpg",
+    "bio": "British astrophysicist and mathematician (1896-1950)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Edward_Arthur_Milne"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q441192"
+      }
+    ]
+  },
+  {
+    "qid": "Q73170",
+    "slug": "wikidata-q73170",
+    "name": "Hans Geitel",
+    "birth_date": "1855-07-16",
+    "born": "1855",
+    "died": "1923",
+    "dates": "1855\u20131923",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Geitel%20Hans-Friedrich%20Wolfenb%C3%BCttel%20Gro%C3%9FeSchule%20%282a%29.jpg",
+    "bio": "German physicist (1855-1923)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Hans_Geitel"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q73170"
+      }
+    ]
+  },
+  {
+    "qid": "Q75088",
+    "slug": "wikidata-q75088",
+    "name": "Johann Friedrich Benzenberg",
+    "birth_date": "1777-05-05",
+    "born": "1777",
+    "died": "1846",
+    "dates": "1777\u20131846",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Friedrich%20Benzenberg.jpg",
+    "bio": "German physicist, astronomer, and university teacher (1777\u20131846)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Johann_Benzenberg"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q75088"
+      }
+    ]
+  },
+  {
+    "qid": "Q291421",
+    "slug": "wikidata-q291421",
+    "name": "Mazlan Othman",
+    "birth_date": "1951-12-11",
+    "born": "1951",
+    "died": "",
+    "dates": "1951",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mazlan%20Othman%2020100615.jpg",
+    "bio": "Malaysian physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Mazlan_Othman"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q291421"
+      }
+    ]
+  },
+  {
+    "qid": "Q66527",
+    "slug": "wikidata-q66527",
+    "name": "August Toepler",
+    "birth_date": "1836-09-07",
+    "born": "1836",
+    "died": "1912",
+    "dates": "1836\u20131912",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DD-PhysikC-Toepler-Relief.jpg",
+    "bio": "German physicist (1836\u20131912)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/August_Toepler"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q66527"
+      }
+    ]
+  },
+  {
+    "qid": "Q60264",
+    "slug": "wikidata-q60264",
+    "name": "Heinrich Barkhausen",
+    "birth_date": "1881-12-02",
+    "born": "1881",
+    "died": "1956",
+    "dates": "1881\u20131956",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20Heinrich%20Barkhausen.jpg",
+    "bio": "German physicist (1881-1956)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Heinrich_Barkhausen"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q60264"
+      }
+    ]
+  },
+  {
+    "qid": "Q60066",
+    "slug": "wikidata-q60066",
+    "name": "Gerhard Ertl",
+    "birth_date": "1936-10-10",
+    "born": "1936",
+    "died": "",
+    "dates": "1936",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Prof%20Ertl-Portrait.jpg",
+    "bio": "German physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Gerhard_Ertl"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q60066"
+      }
+    ]
+  },
+  {
+    "qid": "Q66183",
+    "slug": "wikidata-q66183",
+    "name": "Leo Graetz",
+    "birth_date": "1856-09-16",
+    "born": "1856",
+    "died": "1941",
+    "dates": "1856\u20131941",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Graetz.jpg",
+    "bio": "German physicist (1856\u20131941)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Leo_Graetz"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q66183"
+      }
+    ]
+  },
+  {
+    "qid": "Q67801",
+    "slug": "wikidata-q67801",
+    "name": "Ferdinand Kurlbaum",
+    "birth_date": "1857-10-04",
+    "born": "1857",
+    "died": "1927",
+    "dates": "1857\u20131927",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20D%C3%BChrkoop%20-%20Ferdinand%20Kurlbaum%20%281907%29%20%28KTHzB.jpg",
+    "bio": "German physicist (1857-1927)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Ferdinand_Kurlbaum"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q67801"
+      }
+    ]
+  },
+  {
+    "qid": "Q73363",
+    "slug": "wikidata-q73363",
+    "name": "Ewald Wollny",
+    "birth_date": "1846-03-20",
+    "born": "1846",
+    "died": "1901",
+    "dates": "1846\u20131901",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ewald%20Wollny.jpg",
+    "bio": "German agricultural physicist (1846\u20131901)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Ewald_Wollny"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q73363"
+      }
+    ]
+  },
+  {
+    "qid": "Q70996",
+    "slug": "wikidata-q70996",
+    "name": "Georg von Arco",
+    "birth_date": "1869-08-30",
+    "born": "1869",
+    "died": "1940",
+    "dates": "1869\u20131940",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-12242%2C%20Georg%20Graf%20von%20Arco.jpg",
+    "bio": "German physicist (1869\u20131940)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Georg_von_Arco"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q70996"
+      }
+    ]
+  },
+  {
+    "qid": "Q68516",
+    "slug": "wikidata-q68516",
+    "name": "Fritz Houtermans",
+    "birth_date": "1903-01-22",
+    "born": "1903",
+    "died": "1966",
+    "dates": "1903\u20131966",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fritz-Houtermans1927.jpg",
+    "bio": "physicist (1903-1966)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Fritz_Houtermans"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q68516"
+      }
+    ]
+  },
+  {
+    "qid": "Q70841",
+    "slug": "wikidata-q70841",
+    "name": "Winfried Otto Schumann",
+    "birth_date": "1888-05-20",
+    "born": "1888",
+    "died": "1974",
+    "dates": "1888\u20131974",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Winfried%20Otto%20Schumann.jpeg",
+    "bio": "German geophysicist (1888-1974)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Winfried_Otto_Schumann"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q70841"
+      }
+    ]
+  },
+  {
+    "qid": "Q65191",
+    "slug": "wikidata-q65191",
+    "name": "Friedrich Ernst Dorn",
+    "birth_date": "1848-07-27",
+    "born": "1848",
+    "died": "1916",
+    "dates": "1848\u20131916",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DORN%20Friedrich%20Ernst.jpg",
+    "bio": "German physicist (1848\u20131916)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Ernst_Dorn"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q65191"
+      }
+    ]
+  },
+  {
+    "qid": "Q59478",
+    "slug": "wikidata-q59478",
+    "name": "George Gamow",
+    "birth_date": "1904-03-04",
+    "born": "1904",
+    "died": "1968",
+    "dates": "1904\u20131968",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%A0%BC%C2%B7%E5%AE%89%C2%B7%E4%BC%BD%E8%8E%AB%E5%A4%AB.jpg",
+    "bio": "Russian-American theoretical physicist and cosmologist (1904\u20131968)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/George_Gamow"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q59478"
+      }
+    ],
+    "contribution": "Notable work includes cosmic microwave background."
+  },
+  {
+    "qid": "Q67170",
+    "slug": "wikidata-q67170",
+    "name": "Gottfried Osann",
+    "birth_date": "1796-10-26",
+    "born": "1796",
+    "died": "1866",
+    "dates": "1796\u20131866",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gottfried%20Osann%201823.png",
+    "bio": "German chemist and physicist (1797\u20131866)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Gottfried_Osann"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q67170"
+      }
+    ]
+  },
+  {
+    "qid": "Q74345",
+    "slug": "wikidata-q74345",
+    "name": "Daniel Gralath",
+    "birth_date": "1708-05-30",
+    "born": "1708",
+    "died": "1767",
+    "dates": "1708\u20131767",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Gralath.jpg",
+    "bio": "18th century physicist and mayor of Gdansk",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Gralath"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q74345"
+      }
+    ]
+  },
+  {
+    "qid": "Q64631",
+    "slug": "wikidata-q64631",
+    "name": "Orazio Svelto",
+    "birth_date": "1936-02-21",
+    "born": "1936",
+    "died": "2026",
+    "dates": "1936\u20132026",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fotografia%20Orazio%20Svelto%20DSC02661.jpg",
+    "bio": "Italian engineer and physicist (1936-2026)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Orazio_Svelto"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q64631"
+      }
+    ]
+  },
+  {
+    "qid": "Q66308",
+    "slug": "wikidata-q66308",
+    "name": "Kurt Diebner",
+    "birth_date": "1905-05-13",
+    "born": "1905",
+    "died": "1964",
+    "dates": "1905\u20131964",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Diebner.jpg",
+    "bio": "German physicist (1905\u20131964)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Kurt_Diebner"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q66308"
+      }
+    ]
+  },
+  {
+    "qid": "Q67089",
+    "slug": "wikidata-q67089",
+    "name": "Rudolf Kohlrausch",
+    "birth_date": "1809-11-06",
+    "born": "1809",
+    "died": "1858",
+    "dates": "1809\u20131858",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Kohlrausch.jpg",
+    "bio": "German physicist (1809\u20131858)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Rudolf_Kohlrausch"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q67089"
+      }
+    ]
+  },
+  {
+    "qid": "Q64550",
+    "slug": "wikidata-q64550",
+    "name": "Walter M. Elsasser",
+    "birth_date": "1904-03-20",
+    "born": "1904",
+    "died": "1991",
+    "dates": "1904\u20131991",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Waltermelsasser.jpg",
+    "bio": "German-American physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Walter_M._Elsasser"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q64550"
+      }
+    ]
+  },
+  {
+    "qid": "Q70999",
+    "slug": "wikidata-q70999",
+    "name": "Manfred von Ardenne",
+    "birth_date": "1907-01-20",
+    "born": "1907",
+    "died": "1997",
+    "dates": "1907\u20131997",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-K0917-500%2C%20Prof.%20Manfred%20v.%20Ardenne.jpg",
+    "bio": "German researcher and applied physicist (1907-1997)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Manfred_von_Ardenne"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q70999"
+      }
+    ]
+  },
+  {
+    "qid": "Q64511",
+    "slug": "wikidata-q64511",
+    "name": "Adolfas Jucys",
+    "birth_date": "1904-09-12",
+    "born": "1904",
+    "died": "1974",
+    "dates": "1904\u20131974",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adolfas%20Jucys.jpg",
+    "bio": "Lithuanian theoretical physicist (1904-1974)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Adolfas_Jucys"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q64511"
+      }
+    ]
+  },
+  {
+    "qid": "Q287433",
+    "slug": "wikidata-q287433",
+    "name": "Saul A. Teukolsky",
+    "birth_date": "1947-08-02",
+    "born": "1947",
+    "died": "",
+    "dates": "1947",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SaulTeukolsky1975.jpg",
+    "bio": "astrophysicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Saul_Teukolsky"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q287433"
+      }
+    ],
+    "contribution": "Notable work includes Numerical Recipes."
+  },
+  {
+    "qid": "Q70532",
+    "slug": "wikidata-q70532",
+    "name": "Hans Georg Dehmelt",
+    "birth_date": "1922-09-09",
+    "born": "1922",
+    "died": "2017",
+    "dates": "1922\u20132017",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Dehmelt.jpg",
+    "bio": "German physicist (1922-2017)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Hans_Georg_Dehmelt"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q70532"
+      }
+    ]
+  },
+  {
     "qid": "Q57938",
     "slug": "wikidata-q57938",
     "name": "Fritz London",
@@ -708,50 +1395,6 @@
       }
     ],
     "contribution": "Notable work includes London dispersion force."
-  },
-  {
-    "qid": "Q67170",
-    "slug": "wikidata-q67170",
-    "name": "Gottfried Osann",
-    "birth_date": "1797-01-01",
-    "born": "1797",
-    "died": "1866",
-    "dates": "1797\u20131866",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gottfried%20Osann%201823.png",
-    "bio": "German chemist and physicist (1797\u20131866)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Gottfried_Osann"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q67170"
-      }
-    ]
-  },
-  {
-    "qid": "Q64980",
-    "slug": "wikidata-q64980",
-    "name": "Paul Rudolph",
-    "birth_date": "1858-01-14",
-    "born": "1858",
-    "died": "1935",
-    "dates": "1858\u20131935",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudolph-paul-in-photographische-correspondenz-jg64-1928-nr11-nr772-nov-s325.jpg",
-    "bio": "physicist (1858-1935)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Paul_Rudolph_(physicist)"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q64980"
-      }
-    ]
   },
   {
     "qid": "Q75126",
@@ -798,158 +1441,134 @@
     ]
   },
   {
-    "qid": "Q761883",
-    "slug": "wikidata-q761883",
-    "name": "Wander Johannes de Haas",
-    "birth_date": "1878-03-02",
-    "born": "1878",
-    "died": "1960",
-    "dates": "1878\u20131960",
+    "qid": "Q73011",
+    "slug": "wikidata-q73011",
+    "name": "Johann Gottlieb N\u00f6rremberg",
+    "birth_date": "1787-08-11",
+    "born": "1787",
+    "died": "1862",
+    "dates": "1787\u20131862",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wander%20Johannes%20de%20Haas%20%281878-1960%29.%20De%20huldiging%20van%20Professor%20Lorentz%20bij%20de%20Hollandse%20Maatschappij%20der%20Wetenschappen%20in%201925%20%28cropped%29.jpg",
-    "bio": "Dutch physicist (1878\u20131960)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Gottlieb%20N%C3%B6rrenberg%20-%20Kauernde%20Aphrodite%20%28Daguerreotypie%201839%29.jpg",
+    "bio": "German physicist (1787-1862)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Wander_Johannes_de_Haas"
+        "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_N%C3%B6rrenberg"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q761883"
+        "url": "http://www.wikidata.org/entity/Q73011"
       }
     ]
   },
   {
-    "qid": "Q60024",
-    "slug": "wikidata-q60024",
-    "name": "Hermann von Helmholtz",
-    "birth_date": "1821-08-31",
-    "born": "1821",
-    "died": "1894",
-    "dates": "1821\u20131894",
+    "qid": "Q70523",
+    "slug": "wikidata-q70523",
+    "name": "Hermann Knoblauch",
+    "birth_date": "1820-04-11",
+    "born": "1820",
+    "died": "1895",
+    "dates": "1820\u20131895",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20von%20Helmholtz.jpg",
-    "bio": "German physicist and physiologist (1821-1894)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Das%20Fotoalbum%20f%C3%BCr%20Weierstra%C3%9F%20033%20%28Hermann%20Knoblauch%29.jpg",
+    "bio": "German physicist (1820\u20131895)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hermann_von_Helmholtz"
+        "url": "https://en.wikipedia.org/wiki/Hermann_Knoblauch"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60024"
-      }
-    ],
-    "contribution": "Notable work includes conservation of energy."
-  },
-  {
-    "qid": "Q754748",
-    "slug": "wikidata-q754748",
-    "name": "Athanase Dupr\u00e9",
-    "birth_date": "1808-12-28",
-    "born": "1808",
-    "died": "1869",
-    "dates": "1808\u20131869",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Athanase%20Dupre.png",
-    "bio": "French mathematician and physicist (1808\u20131869)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Athanase_Dupr%C3%A9"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q754748"
-      }
-    ],
-    "contribution": "Notable work includes Dupr\u00e9 equation."
-  },
-  {
-    "qid": "Q61197",
-    "slug": "wikidata-q61197",
-    "name": "Johann Christian Poggendorff",
-    "birth_date": "1796-12-29",
-    "born": "1796",
-    "died": "1877",
-    "dates": "1796\u20131877",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Christian%20Poggendorff.jpg",
-    "bio": "German physicist (1796\u20131877)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Johann_Christian_Poggendorff"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q61197"
+        "url": "http://www.wikidata.org/entity/Q70523"
       }
     ]
   },
   {
-    "qid": "Q750526",
-    "slug": "wikidata-q750526",
-    "name": "Astrid Beckmann",
-    "birth_date": "1957-12-20",
-    "born": "1957",
-    "died": "",
-    "dates": "1957",
+    "qid": "Q68510",
+    "slug": "wikidata-q68510",
+    "name": "Max Steenbeck",
+    "birth_date": "1904-03-21",
+    "born": "1904",
+    "died": "1981",
+    "dates": "1904\u20131981",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Astrid%20Beckmann.jpg",
-    "bio": "German mathematician and physicist",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-J0312-0025-001%2C%20Berlin%2C%2022.%20DDR-Staatsratsitzung.jpg",
+    "bio": "German physicist (1904\u20131981)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Astrid_Beckmann"
+        "url": "https://en.wikipedia.org/wiki/Max_Steenbeck"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q750526"
+        "url": "http://www.wikidata.org/entity/Q68510"
       }
     ]
   },
   {
-    "qid": "Q764747",
-    "slug": "wikidata-q764747",
-    "name": "Derek J. de Solla Price",
-    "birth_date": "1922-01-22",
-    "born": "1922",
-    "died": "1983",
-    "dates": "1922\u20131983",
+    "qid": "Q71220",
+    "slug": "wikidata-q71220",
+    "name": "Herwig Schopper",
+    "birth_date": "1924-02-28",
+    "born": "1924",
+    "died": "2025",
+    "dates": "1924\u20132025",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DerekdeSollaPrice.jpg",
-    "bio": "British historian and physicist (1922\u20131983)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Herwig%20Schopper.jpg",
+    "bio": "German experimental physicist (1924\u20132025)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Derek_J._de_Solla_Price"
+        "url": "https://en.wikipedia.org/wiki/Herwig_Schopper"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q764747"
+        "url": "http://www.wikidata.org/entity/Q71220"
       }
     ]
   },
   {
-    "qid": "Q753059",
-    "slug": "wikidata-q753059",
-    "name": "Ata\u00e7 \u0130mamo\u011flu",
-    "birth_date": "1964-08-12",
-    "born": "1964",
-    "died": "",
-    "dates": "1964",
+    "qid": "Q68533",
+    "slug": "wikidata-q68533",
+    "name": "Arthur Korn",
+    "birth_date": "1870-05-20",
+    "born": "1870",
+    "died": "1945",
+    "dates": "1870\u20131945",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ETH-BIB-Imamoglu%2C%20Atac%20%281964-%29-Portr%2018587.tif",
-    "bio": "Turkish-Swiss professor of physics (born 1964)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Korn.jpg",
+    "bio": "German physicist and mathematician (1870\u20131945)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Ata%C3%A7_%C4%B0mamo%C4%9Flu"
+        "url": "https://en.wikipedia.org/wiki/Arthur_Korn"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q753059"
+        "url": "http://www.wikidata.org/entity/Q68533"
+      }
+    ]
+  },
+  {
+    "qid": "Q73058",
+    "slug": "wikidata-q73058",
+    "name": "Willard Boyle",
+    "birth_date": "1924-08-19",
+    "born": "1924",
+    "died": "2011",
+    "dates": "1924\u20132011",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%202009-Press%20Conference%20KVA-23.jpg",
+    "bio": "Canadian physicist and inventor (1924\u20132011)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Willard_Boyle"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q73058"
       }
     ]
   },
@@ -976,6 +1595,295 @@
     ]
   },
   {
+    "qid": "Q439102",
+    "slug": "wikidata-q439102",
+    "name": "Ene Ergma",
+    "birth_date": "1944-02-29",
+    "born": "1944",
+    "died": "",
+    "dates": "1944",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/IRL%20Ene%20Ergma.jpg",
+    "bio": "Estonian politician and astrophysicist (born 1944)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Ene_Ergma"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q439102"
+      }
+    ]
+  },
+  {
+    "qid": "Q441993",
+    "slug": "wikidata-q441993",
+    "name": "Gabriele Veneziano",
+    "birth_date": "1942-09-07",
+    "born": "1942",
+    "died": "",
+    "dates": "1942",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/GabrieleVeneziano.jpg",
+    "bio": "Italian physicist (1942-)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Gabriele_Veneziano"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q441993"
+      }
+    ]
+  },
+  {
+    "qid": "Q70871",
+    "slug": "wikidata-q70871",
+    "name": "Paul Erman",
+    "birth_date": "1764-02-29",
+    "born": "1764",
+    "died": "1851",
+    "dates": "1764\u20131851",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Erman%20%28cropped%29.jpg",
+    "bio": "German physicist (1764-1851)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Paul_Erman"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q70871"
+      }
+    ]
+  },
+  {
+    "qid": "Q73060",
+    "slug": "wikidata-q73060",
+    "name": "Wilhelm Hallwachs",
+    "birth_date": "1859-07-09",
+    "born": "1859",
+    "died": "1922",
+    "dates": "1859\u20131922",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Sterl%20-%20Wilhelm%20Hallwachs%201907.jpg",
+    "bio": "physicist, photoelectric effect (1859-1922)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Wilhelm_Hallwachs"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q73060"
+      }
+    ]
+  },
+  {
+    "qid": "Q62271",
+    "slug": "wikidata-q62271",
+    "name": "Max Abraham",
+    "birth_date": "1875-03-26",
+    "born": "1875",
+    "died": "1922",
+    "dates": "1875\u20131922",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Max%20abraham.png",
+    "bio": "German physicist (1875-1922)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Max_Abraham"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q62271"
+      }
+    ],
+    "contribution": "Notable work includes Abraham\u2013Minkowski controversy."
+  },
+  {
+    "qid": "Q61761",
+    "slug": "wikidata-q61761",
+    "name": "Pascual Jordan",
+    "birth_date": "1902-10-18",
+    "born": "1902",
+    "died": "1980",
+    "dates": "1902\u20131980",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pascual%20Jordan%201920s.jpg",
+    "bio": "German physicist and politician (1902-1980)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Pascual_Jordan"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61761"
+      }
+    ],
+    "contribution": "Notable work includes Jordan map."
+  },
+  {
+    "qid": "Q65825",
+    "slug": "wikidata-q65825",
+    "name": "Richard Mollier",
+    "birth_date": "1863-11-30",
+    "born": "1863",
+    "died": "1935",
+    "dates": "1863\u20131935",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Mollier%20%281%29.jpg",
+    "bio": "German physicist (1863\u20131935)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Richard_Mollier"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q65825"
+      }
+    ]
+  },
+  {
+    "qid": "Q64980",
+    "slug": "wikidata-q64980",
+    "name": "Paul Rudolph",
+    "birth_date": "1858-01-14",
+    "born": "1858",
+    "died": "1935",
+    "dates": "1858\u20131935",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudolph-paul-in-photographische-correspondenz-jg64-1928-nr11-nr772-nov-s325.jpg",
+    "bio": "physicist (1858-1935)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Paul_Rudolph_(physicist)"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q64980"
+      }
+    ]
+  },
+  {
+    "qid": "Q445635",
+    "slug": "wikidata-q445635",
+    "name": "Fang Lizhi",
+    "birth_date": "1936-02-12",
+    "born": "1936",
+    "died": "2012",
+    "dates": "1936\u20132012",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fang%20Lizhi%20%2810455658873%29%20%28cropped%29.jpg",
+    "bio": "Professor of astrophysics; civil rights activist and dissident (1936\u20132012)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Fang_Lizhi"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q445635"
+      }
+    ]
+  },
+  {
+    "qid": "Q39599",
+    "slug": "wikidata-q39599",
+    "name": "Christiaan Huygens",
+    "birth_date": "1629-04-14",
+    "born": "1629",
+    "died": "1695",
+    "dates": "1629\u20131695",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christiaan-huygens4.jpg",
+    "bio": "Dutch mathematician, physicist and astronomer (1629\u20131695)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q39599"
+      }
+    ],
+    "contribution": "Notable work includes Cosmotheoros."
+  },
+  {
+    "qid": "Q61197",
+    "slug": "wikidata-q61197",
+    "name": "Johann Christian Poggendorff",
+    "birth_date": "1796-12-29",
+    "born": "1796",
+    "died": "1877",
+    "dates": "1796\u20131877",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Christian%20Poggendorff.jpg",
+    "bio": "German physicist (1796\u20131877)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Johann_Christian_Poggendorff"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61197"
+      }
+    ]
+  },
+  {
+    "qid": "Q61810",
+    "slug": "wikidata-q61810",
+    "name": "Heinrich Rubens",
+    "birth_date": "1865-03-30",
+    "born": "1865",
+    "died": "1922",
+    "dates": "1865\u20131922",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Rubens%20-%201911%20Solvay%20conference.jpg%20%28cropped%29.png",
+    "bio": "German physicist (1865-1922)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Heinrich_Rubens"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61810"
+      }
+    ]
+  },
+  {
+    "qid": "Q61771",
+    "slug": "wikidata-q61771",
+    "name": "Emil Wiechert",
+    "birth_date": "1861-01-01",
+    "born": "1861",
+    "died": "1928",
+    "dates": "1861\u20131928",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emil%20Wiechert.jpg",
+    "bio": "German geophysicist and seismologist (1861-1928)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Emil_Wiechert"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61771"
+      }
+    ]
+  },
+  {
     "qid": "Q61201",
     "slug": "wikidata-q61201",
     "name": "Friedrich Hund",
@@ -998,24 +1906,24 @@
     ]
   },
   {
-    "qid": "Q60347",
-    "slug": "wikidata-q60347",
-    "name": "Walter H. Schottky",
-    "birth_date": "1886-07-23",
-    "born": "1886",
-    "died": "1976",
-    "dates": "1886\u20131976",
+    "qid": "Q61045",
+    "slug": "wikidata-q61045",
+    "name": "David J. Wineland",
+    "birth_date": "1944-02-24",
+    "born": "1944",
+    "died": "",
+    "dates": "1944",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Hermann%20Schottky%20%281886-1976%29.jpg",
-    "bio": "German physicist (1886\u20131976)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Wineland%202008.jpg",
+    "bio": "American physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Walter_Schottky"
+        "url": "https://en.wikipedia.org/wiki/David_J._Wineland"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60347"
+        "url": "http://www.wikidata.org/entity/Q61045"
       }
     ]
   },
@@ -1042,113 +1950,46 @@
     ]
   },
   {
-    "qid": "Q757812",
-    "slug": "wikidata-q757812",
-    "name": "Atsuto Suzuki",
-    "birth_date": "1946-10-03",
-    "born": "1946",
+    "qid": "Q444025",
+    "slug": "wikidata-q444025",
+    "name": "Peter Galison",
+    "birth_date": "1955-05-17",
+    "born": "1955",
     "died": "",
-    "dates": "1946",
+    "dates": "1955",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Atsuto%20Suzuki%20cropped%202%20Atsuto%20Suzuki%2020211103.jpg",
-    "bio": "physicist in Japan",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Galison%2C%20HSS%202007.jpg",
+    "bio": "American historian of science and physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Atsuto_Suzuki"
+        "url": "https://en.wikipedia.org/wiki/Peter_Galison"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q757812"
+        "url": "http://www.wikidata.org/entity/Q444025"
       }
     ]
   },
   {
-    "qid": "Q59478",
-    "slug": "wikidata-q59478",
-    "name": "George Gamow",
-    "birth_date": "1904-03-04",
-    "born": "1904",
-    "died": "1968",
-    "dates": "1904\u20131968",
+    "qid": "Q61090",
+    "slug": "wikidata-q61090",
+    "name": "Friedrich Kohlrausch",
+    "birth_date": "1840-10-14",
+    "born": "1840",
+    "died": "1910",
+    "dates": "1840\u20131910",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%A0%BC%C2%B7%E5%AE%89%C2%B7%E4%BC%BD%E8%8E%AB%E5%A4%AB.jpg",
-    "bio": "Russian-American theoretical physicist and cosmologist (1904\u20131968)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Kohlrausch.jpg",
+    "bio": "German physicist (1840-1910)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/George_Gamow"
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Kohlrausch_(physicist)"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q59478"
-      }
-    ],
-    "contribution": "Notable work includes One Two Three... Infinity."
-  },
-  {
-    "qid": "Q40262",
-    "slug": "wikidata-q40262",
-    "name": "David Gross",
-    "birth_date": "1941-02-19",
-    "born": "1941",
-    "died": "",
-    "dates": "1941",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Gross%20LANL.jpg",
-    "bio": "American particle physicist and string theorist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/David_Gross"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q40262"
-      }
-    ]
-  },
-  {
-    "qid": "Q76766",
-    "slug": "wikidata-q76766",
-    "name": "Gerd Binnig",
-    "birth_date": "1947-07-20",
-    "born": "1947",
-    "died": "",
-    "dates": "1947",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gerd%20Binnig%20sw.jpg",
-    "bio": "German physicist (born 1947)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Gerd_Binnig"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76766"
-      }
-    ]
-  },
-  {
-    "qid": "Q40102",
-    "slug": "wikidata-q40102",
-    "name": "Danielle Fong",
-    "birth_date": "1987-10-30",
-    "born": "1987",
-    "died": "",
-    "dates": "1987",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Danielle-fong.jpeg",
-    "bio": "Canadian entrepreneur, computer scientist and physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Danielle_Fong"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q40102"
+        "url": "http://www.wikidata.org/entity/Q61090"
       }
     ]
   },
@@ -1171,50 +2012,6 @@
       {
         "title": "Wikidata record",
         "url": "http://www.wikidata.org/entity/Q75443"
-      }
-    ]
-  },
-  {
-    "qid": "Q784945",
-    "slug": "wikidata-q784945",
-    "name": "Luciano Fonda",
-    "birth_date": "1931-12-12",
-    "born": "1931",
-    "died": "1998",
-    "dates": "1931\u20131998",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Luciano%201.jpg",
-    "bio": "Italian physicist (1931\u20131998)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Luciano_Fonda"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q784945"
-      }
-    ]
-  },
-  {
-    "qid": "Q787109",
-    "slug": "wikidata-q787109",
-    "name": "Stephen Shenker",
-    "birth_date": "1953-01-01",
-    "born": "1953",
-    "died": "",
-    "dates": "1953",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SteveShenkerStanford2009.jpg",
-    "bio": "American physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Stephen_Shenker"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q787109"
       }
     ]
   },
@@ -1264,382 +2061,6 @@
     ]
   },
   {
-    "qid": "Q60052",
-    "slug": "wikidata-q60052",
-    "name": "Gustav Kirchhoff",
-    "birth_date": "1824-03-12",
-    "born": "1824",
-    "died": "1887",
-    "dates": "1824\u20131887",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Robert%20Kirchhoff.jpg",
-    "bio": "German physicist (1824\u20131887)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Gustav_Kirchhoff"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60052"
-      }
-    ]
-  },
-  {
-    "qid": "Q779433",
-    "slug": "wikidata-q779433",
-    "name": "Sidney Drell",
-    "birth_date": "1926-09-13",
-    "born": "1926",
-    "died": "2016",
-    "dates": "1926\u20132016",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sidney%20Drell.jpg",
-    "bio": "American physicist (1926\u20132016)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Sidney_Drell"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q779433"
-      }
-    ]
-  },
-  {
-    "qid": "Q75088",
-    "slug": "wikidata-q75088",
-    "name": "Johann Friedrich Benzenberg",
-    "birth_date": "1777-05-05",
-    "born": "1777",
-    "died": "1846",
-    "dates": "1777\u20131846",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Friedrich%20Benzenberg.jpg",
-    "bio": "German physicist, astronomer, and university teacher (1777\u20131846)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Johann_Benzenberg"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q75088"
-      }
-    ]
-  },
-  {
-    "qid": "Q41257",
-    "slug": "wikidata-q41257",
-    "name": "Heinrich Hertz",
-    "birth_date": "1857-02-22",
-    "born": "1857",
-    "died": "1894",
-    "dates": "1857\u20131894",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HEINRICH%20HERTZ.JPG",
-    "bio": "German physicist (1857\u20131894)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q41257"
-      }
-    ]
-  },
-  {
-    "qid": "Q60264",
-    "slug": "wikidata-q60264",
-    "name": "Heinrich Barkhausen",
-    "birth_date": "1881-12-02",
-    "born": "1881",
-    "died": "1956",
-    "dates": "1881\u20131956",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20Heinrich%20Barkhausen.jpg",
-    "bio": "German physicist (1881-1956)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Heinrich_Barkhausen"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60264"
-      }
-    ]
-  },
-  {
-    "qid": "Q60066",
-    "slug": "wikidata-q60066",
-    "name": "Gerhard Ertl",
-    "birth_date": "1936-10-10",
-    "born": "1936",
-    "died": "",
-    "dates": "1936",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Prof%20Ertl-Portrait.jpg",
-    "bio": "German physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Gerhard_Ertl"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60066"
-      }
-    ]
-  },
-  {
-    "qid": "Q73363",
-    "slug": "wikidata-q73363",
-    "name": "Ewald Wollny",
-    "birth_date": "1846-03-20",
-    "born": "1846",
-    "died": "1901",
-    "dates": "1846\u20131901",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ewald%20Wollny.jpg",
-    "bio": "German agricultural physicist (1846\u20131901)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Ewald_Wollny"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q73363"
-      }
-    ]
-  },
-  {
-    "qid": "Q76462",
-    "slug": "wikidata-q76462",
-    "name": "Wolfgang Ketterle",
-    "birth_date": "1957-10-21",
-    "born": "1957",
-    "died": "",
-    "dates": "1957",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ketterle.jpg",
-    "bio": "German physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Wolfgang_Ketterle"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76462"
-      }
-    ]
-  },
-  {
-    "qid": "Q763834",
-    "slug": "wikidata-q763834",
-    "name": "August Schmidt",
-    "birth_date": "1840-01-01",
-    "born": "1840",
-    "died": "1929",
-    "dates": "1840\u20131929",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/August%20Schmidt%20%28First%20Seismological%20Conference%201901%29.jpg",
-    "bio": "German geophysicist and meteorologist (1840\u20131929)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Carl_August_von_Schmidt"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q763834"
-      }
-    ]
-  },
-  {
-    "qid": "Q76373",
-    "slug": "wikidata-q76373",
-    "name": "George E. Smith",
-    "birth_date": "1930-05-10",
-    "born": "1930",
-    "died": "2025",
-    "dates": "1930\u20132025",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%202009-Press%20Conference%20KVA-27.jpg",
-    "bio": "Nobel prize winning American physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/George_E._Smith"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76373"
-      }
-    ]
-  },
-  {
-    "qid": "Q67089",
-    "slug": "wikidata-q67089",
-    "name": "Rudolf Kohlrausch",
-    "birth_date": "1809-11-06",
-    "born": "1809",
-    "died": "1858",
-    "dates": "1809\u20131858",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Kohlrausch.jpg",
-    "bio": "German physicist (1809\u20131858)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Rudolf_Kohlrausch"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q67089"
-      }
-    ]
-  },
-  {
-    "qid": "Q64511",
-    "slug": "wikidata-q64511",
-    "name": "Adolfas Jucys",
-    "birth_date": "1904-09-12",
-    "born": "1904",
-    "died": "1974",
-    "dates": "1904\u20131974",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adolfas%20Jucys.jpg",
-    "bio": "Lithuanian theoretical physicist (1904-1974)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Adolfas_Jucys"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q64511"
-      }
-    ]
-  },
-  {
-    "qid": "Q64981",
-    "slug": "wikidata-q64981",
-    "name": "Otto Lehmann",
-    "birth_date": "1855-01-13",
-    "born": "1855",
-    "died": "1922",
-    "dates": "1855\u20131922",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Lehmann.jpg",
-    "bio": "German physicist (1855\u20131922)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Otto_Lehmann_(physicist)"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q64981"
-      }
-    ]
-  },
-  {
-    "qid": "Q65705",
-    "slug": "wikidata-q65705",
-    "name": "Albert Betz",
-    "birth_date": "1885-12-25",
-    "born": "1885",
-    "died": "1968",
-    "dates": "1885\u20131968",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Betz.jpg",
-    "bio": "German physicist (1885\u20131968)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Albert_Betz"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q65705"
-      }
-    ]
-  },
-  {
-    "qid": "Q39599",
-    "slug": "wikidata-q39599",
-    "name": "Christiaan Huygens",
-    "birth_date": "1629-04-14",
-    "born": "1629",
-    "died": "1695",
-    "dates": "1629\u20131695",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christiaan-huygens4.jpg",
-    "bio": "Dutch mathematician, physicist and astronomer (1629\u20131695)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q39599"
-      }
-    ],
-    "contribution": "Notable work includes De Saturni Luna Observatio Nova."
-  },
-  {
-    "qid": "Q60579",
-    "slug": "wikidata-q60579",
-    "name": "Moritz von Jacobi",
-    "birth_date": "1801-09-21",
-    "born": "1801",
-    "died": "1874",
-    "dates": "1801\u20131874",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hermann%20von%20Jacobi%201856%20%281%29.jpg",
-    "bio": "German-Russian engineer and physicist (1801\u20131874)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Moritz_von_Jacobi"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60579"
-      }
-    ],
-    "contribution": "Notable work includes electrotyping."
-  },
-  {
-    "qid": "Q68556",
-    "slug": "wikidata-q68556",
-    "name": "Heinrich Kayser",
-    "birth_date": "1853-03-16",
-    "born": "1853",
-    "died": "1910",
-    "dates": "1853\u20131910",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Kayser.jpg",
-    "bio": "German physicist (1853\u20131940)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Heinrich_Kayser"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q68556"
-      }
-    ]
-  },
-  {
     "qid": "Q60815",
     "slug": "wikidata-q60815",
     "name": "Brian Greene",
@@ -1685,71 +2106,26 @@
     "contribution": "Notable work includes Einstein's Collected Works."
   },
   {
-    "qid": "Q67765",
-    "slug": "wikidata-q67765",
-    "name": "Manuel Cardona Castro",
-    "birth_date": "1934-09-07",
-    "born": "1934",
-    "died": "2014",
-    "dates": "1934\u20132014",
+    "qid": "Q440387",
+    "slug": "wikidata-q440387",
+    "name": "Claudio Bunster",
+    "birth_date": "1947-04-15",
+    "born": "1947",
+    "died": "",
+    "dates": "1947",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Manuel%20Cardona.jpg",
-    "bio": "Spanish physicist (1934\u20132014)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Claudio%20Bunster.jpg",
+    "bio": "Chilean physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Manuel_Cardona"
+        "url": "https://en.wikipedia.org/wiki/Claudio_Bunster"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q67765"
+        "url": "http://www.wikidata.org/entity/Q440387"
       }
     ]
-  },
-  {
-    "qid": "Q69412",
-    "slug": "wikidata-q69412",
-    "name": "Rolf Landauer",
-    "birth_date": "1927-02-04",
-    "born": "1927",
-    "died": "1999",
-    "dates": "1927\u20131999",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rolf%20Landauer.jpg",
-    "bio": "American-German physicist, engineer (1927-1999)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Rolf_Landauer"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q69412"
-      }
-    ]
-  },
-  {
-    "qid": "Q60429",
-    "slug": "wikidata-q60429",
-    "name": "Chandrasekhara Venkata Raman",
-    "birth_date": "1888-11-07",
-    "born": "1888",
-    "died": "1970",
-    "dates": "1888\u20131970",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20CV%20Raman.JPG",
-    "bio": "Indian physicist (1888\u20131970)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/C._V._Raman"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q60429"
-      }
-    ],
-    "contribution": "Notable work includes Raman scattering."
   },
   {
     "qid": "Q65466",
@@ -1774,181 +2150,116 @@
     ]
   },
   {
-    "qid": "Q775969",
-    "slug": "wikidata-q775969",
-    "name": "Dirk Coster",
-    "birth_date": "1889-10-05",
-    "born": "1889",
-    "died": "1950",
-    "dates": "1889\u20131950",
+    "qid": "Q440196",
+    "slug": "wikidata-q440196",
+    "name": "David Enskog",
+    "birth_date": "1884-04-22",
+    "born": "1884",
+    "died": "1947",
+    "dates": "1884\u20131947",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DirkCoster1930s.jpg",
-    "bio": "Dutch physicist (1889\u20131950)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Enskog.jpg",
+    "bio": "Swedish mathematician and physicist (1884\u20131947)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Dirk_Coster"
+        "url": "https://en.wikipedia.org/wiki/David_Enskog"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q775969"
-      }
-    ]
-  },
-  {
-    "qid": "Q67020",
-    "slug": "wikidata-q67020",
-    "name": "Gustav Mie",
-    "birth_date": "1868-09-29",
-    "born": "1868",
-    "died": "1957",
-    "dates": "1868\u20131957",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/GustavMie.gif",
-    "bio": "German physicist (1868-1957)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Gustav_Mie"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q67020"
-      }
-    ]
-  },
-  {
-    "qid": "Q43393",
-    "slug": "wikidata-q43393",
-    "name": "Robert Boyle",
-    "birth_date": "1627-01-25",
-    "born": "1627",
-    "died": "1691",
-    "dates": "1627\u20131691",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Shannon%20Portrait%20of%20the%20Hon%20Robert%20Boyle.jpg",
-    "bio": "Anglo-Irish natural philosopher, chemist, physicist, and inventor (1627-1691)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Robert_Boyle"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q43393"
+        "url": "http://www.wikidata.org/entity/Q440196"
       }
     ],
-    "contribution": "Notable work includes Boyle's law."
+    "contribution": "Notable work includes Chapman\u2013Enskog theory."
   },
   {
-    "qid": "Q76474",
-    "slug": "wikidata-q76474",
-    "name": "Walther Bothe",
-    "birth_date": "1891-01-08",
-    "born": "1891",
-    "died": "1957",
-    "dates": "1891\u20131957",
+    "qid": "Q71665",
+    "slug": "wikidata-q71665",
+    "name": "Heinz Haber",
+    "birth_date": "1913-05-15",
+    "born": "1913",
+    "died": "1990",
+    "dates": "1913\u20131990",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bothe.jpg",
-    "bio": "German physicist, mathematician and chemist (1891\u20131957)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Haber%20Braun.jpg",
+    "bio": "German physicist (1913\u20131990)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Walther_Bothe"
+        "url": "https://en.wikipedia.org/wiki/Heinz_Haber"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76474"
+        "url": "http://www.wikidata.org/entity/Q71665"
       }
     ]
   },
   {
-    "qid": "Q823872",
-    "slug": "wikidata-q823872",
-    "name": "Bernd T. Matthias",
-    "birth_date": "1918-06-08",
-    "born": "1918",
-    "died": "1980",
-    "dates": "1918\u20131980",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernd%20Matthias.jpg",
-    "bio": "American physicist (1918-1980)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Bernd_T._Matthias"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q823872"
-      }
-    ]
-  },
-  {
-    "qid": "Q66183",
-    "slug": "wikidata-q66183",
-    "name": "Leo Graetz",
-    "birth_date": "1856-09-16",
-    "born": "1856",
-    "died": "1941",
-    "dates": "1856\u20131941",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Graetz.jpg",
-    "bio": "German physicist (1856\u20131941)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Leo_Graetz"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q66183"
-      }
-    ]
-  },
-  {
-    "qid": "Q67801",
-    "slug": "wikidata-q67801",
-    "name": "Ferdinand Kurlbaum",
-    "birth_date": "1857-10-04",
+    "qid": "Q41257",
+    "slug": "wikidata-q41257",
+    "name": "Heinrich Hertz",
+    "birth_date": "1857-02-22",
     "born": "1857",
-    "died": "1927",
-    "dates": "1857\u20131927",
+    "died": "1894",
+    "dates": "1857\u20131894",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20D%C3%BChrkoop%20-%20Ferdinand%20Kurlbaum%20%281907%29%20%28KTHzB.jpg",
-    "bio": "German physicist (1857-1927)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HEINRICH%20HERTZ.JPG",
+    "bio": "German physicist (1857\u20131894)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Ferdinand_Kurlbaum"
+        "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q67801"
+        "url": "http://www.wikidata.org/entity/Q41257"
       }
     ]
   },
   {
-    "qid": "Q61771",
-    "slug": "wikidata-q61771",
-    "name": "Emil Wiechert",
-    "birth_date": "1861-12-26",
-    "born": "1861",
-    "died": "1928",
-    "dates": "1861\u20131928",
+    "qid": "Q441154",
+    "slug": "wikidata-q441154",
+    "name": "Victor Weisskopf",
+    "birth_date": "1908-09-19",
+    "born": "1908",
+    "died": "2002",
+    "dates": "1908\u20132002",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emil%20Wiechert.jpg",
-    "bio": "German geophysicist and seismologist (1861-1928)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/VictorWeisskopft-LosAlamos.jpg",
+    "bio": "Austrian American theoretical physicist (1908\u20132002)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Emil_Wiechert"
+        "url": "https://en.wikipedia.org/wiki/Victor_Weisskopf"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q61771"
+        "url": "http://www.wikidata.org/entity/Q441154"
       }
     ]
+  },
+  {
+    "qid": "Q61735",
+    "slug": "wikidata-q61735",
+    "name": "Rudolf Peierls",
+    "birth_date": "1907-06-05",
+    "born": "1907",
+    "died": "1995",
+    "dates": "1907\u20131995",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peierls%2CRudolf%201966%20G%C3%B6ttingen.jpg",
+    "bio": "German-born British physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Rudolf_Peierls"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61735"
+      }
+    ],
+    "contribution": "Notable work includes Boltzmann\u2013Peierls equation."
   },
   {
     "qid": "Q65574",
@@ -1995,91 +2306,112 @@
     ]
   },
   {
-    "qid": "Q43948",
-    "slug": "wikidata-q43948",
-    "name": "Joseph von Fraunhofer",
-    "birth_date": "1787-03-06",
-    "born": "1787",
-    "died": "1826",
-    "dates": "1787\u20131826",
+    "qid": "Q440006",
+    "slug": "wikidata-q440006",
+    "name": "Anthony Ichiro Sanda",
+    "birth_date": "1944-03-04",
+    "born": "1944",
+    "died": "",
+    "dates": "1944",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20v%20Fraunhofer.jpg",
-    "bio": "Bavarian physicist and optical lens manufacturer",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Anthony-ichiro-sanda.jpg",
+    "bio": "Japanese-American Physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Joseph_von_Fraunhofer"
+        "url": "https://en.wikipedia.org/wiki/Anthony_Ichiro_Sanda"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q43948"
+        "url": "http://www.wikidata.org/entity/Q440006"
       }
     ]
   },
   {
-    "qid": "Q76757",
-    "slug": "wikidata-q76757",
-    "name": "Hagen Kleinert",
-    "birth_date": "1941-06-15",
-    "born": "1941",
-    "died": "2025",
-    "dates": "1941\u20132025",
+    "qid": "Q71574",
+    "slug": "wikidata-q71574",
+    "name": "Paul Richard Heinrich Blasius",
+    "birth_date": "1883-08-09",
+    "born": "1883",
+    "died": "1970",
+    "dates": "1883\u20131970",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hagmich.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Blasius.%20Fr%C3%BChe%20Zeit%20an%20der%20Ingenieurschule.png",
+    "bio": "German physicist (1883\u20131970)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Paul_Richard_Heinrich_Blasius"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q71574"
+      }
+    ]
+  },
+  {
+    "qid": "Q61745",
+    "slug": "wikidata-q61745",
+    "name": "Walter Gerlach",
+    "birth_date": "1889-08-01",
+    "born": "1889",
+    "died": "1979",
+    "dates": "1889\u20131979",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Walther%20Gerlach.JPG",
+    "bio": "German physicist (1889-1979)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Walther_Gerlach"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61745"
+      }
+    ]
+  },
+  {
+    "qid": "Q36067",
+    "slug": "wikidata-q36067",
+    "name": "Hermann Haken",
+    "birth_date": "1927-07-12",
+    "born": "1927",
+    "died": "2024",
+    "dates": "1927\u20132024",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Haken%2C%20Pour%20le%20Merite%202014.jpg",
     "bio": "German physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hagen_Kleinert"
+        "url": "https://en.wikipedia.org/wiki/Hermann_Haken"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76757"
-      }
-    ],
-    "contribution": "Notable work includes world crystal."
-  },
-  {
-    "qid": "Q68516",
-    "slug": "wikidata-q68516",
-    "name": "Fritz Houtermans",
-    "birth_date": "1903-01-22",
-    "born": "1903",
-    "died": "1966",
-    "dates": "1903\u20131966",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fritz-Houtermans1927.jpg",
-    "bio": "physicist (1903-1966)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Fritz_Houtermans"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q68516"
+        "url": "http://www.wikidata.org/entity/Q36067"
       }
     ]
   },
   {
-    "qid": "Q65191",
-    "slug": "wikidata-q65191",
-    "name": "Friedrich Ernst Dorn",
-    "birth_date": "1848-07-27",
-    "born": "1848",
-    "died": "1916",
-    "dates": "1848\u20131916",
+    "qid": "Q76373",
+    "slug": "wikidata-q76373",
+    "name": "George E. Smith",
+    "birth_date": "1930-05-10",
+    "born": "1930",
+    "died": "2025",
+    "dates": "1930\u20132025",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DORN%20Friedrich%20Ernst.jpg",
-    "bio": "German physicist (1848\u20131916)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%202009-Press%20Conference%20KVA-27.jpg",
+    "bio": "Nobel prize winning American physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Friedrich_Ernst_Dorn"
+        "url": "https://en.wikipedia.org/wiki/George_E._Smith"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q65191"
+        "url": "http://www.wikidata.org/entity/Q76373"
       }
     ]
   },
@@ -2104,6 +2436,51 @@
         "url": "http://www.wikidata.org/entity/Q65350"
       }
     ]
+  },
+  {
+    "qid": "Q441099",
+    "slug": "wikidata-q441099",
+    "name": "C. H. D. Buys Ballot",
+    "birth_date": "1817-10-10",
+    "born": "1817",
+    "died": "1890",
+    "dates": "1817\u20131890",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christophorus%20Henricus%20Diedericus%20Buys-Ballot.jpg",
+    "bio": "Dutch physicist (*1817 \u2013 \u20201890)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/C._H._D._Buys_Ballot"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q441099"
+      }
+    ]
+  },
+  {
+    "qid": "Q61774",
+    "slug": "wikidata-q61774",
+    "name": "Franz Ernst Neumann",
+    "birth_date": "1798-09-11",
+    "born": "1798",
+    "died": "1895",
+    "dates": "1798\u20131895",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Ernst%20Neumann%20by%20Rudolf%20Hoffmann%201856%20%28cropped%29.jpg",
+    "bio": "German physicist and mineralogist (1798-1895)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Franz_Ernst_Neumann"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q61774"
+      }
+    ],
+    "contribution": "Notable work includes Kopp's law."
   },
   {
     "qid": "Q65204",
@@ -2151,24 +2528,24 @@
     ]
   },
   {
-    "qid": "Q823151",
-    "slug": "wikidata-q823151",
-    "name": "Hans Frauenfelder",
-    "birth_date": "1922-07-28",
-    "born": "1922",
-    "died": "2022",
-    "dates": "1922\u20132022",
+    "qid": "Q61755",
+    "slug": "wikidata-q61755",
+    "name": "Paul Drude",
+    "birth_date": "1863-07-12",
+    "born": "1863",
+    "died": "1906",
+    "dates": "1863\u20131906",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Frauenfelder.jpg",
-    "bio": "Swiss American physicist (1922\u20132022)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Drude.jpg",
+    "bio": "German physicist specializing in optics",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hans_Frauenfelder"
+        "url": "https://en.wikipedia.org/wiki/Paul_Drude"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q823151"
+        "url": "http://www.wikidata.org/entity/Q61755"
       }
     ]
   },
@@ -2195,179 +2572,180 @@
     ]
   },
   {
-    "qid": "Q76323",
-    "slug": "wikidata-q76323",
-    "name": "Alfred Wegener",
-    "birth_date": "1880-11-01",
-    "born": "1880",
-    "died": "1930",
-    "dates": "1880\u20131930",
+    "qid": "Q64981",
+    "slug": "wikidata-q64981",
+    "name": "Otto Lehmann",
+    "birth_date": "1855-01-13",
+    "born": "1855",
+    "died": "1922",
+    "dates": "1855\u20131922",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Wegener%20ca.1924-30.jpg",
-    "bio": "German climatologist and geophysicist (1880\u20131930)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Lehmann.jpg",
+    "bio": "German physicist (1855\u20131922)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Alfred_Wegener"
+        "url": "https://en.wikipedia.org/wiki/Otto_Lehmann_(physicist)"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76323"
+        "url": "http://www.wikidata.org/entity/Q64981"
+      }
+    ]
+  },
+  {
+    "qid": "Q62108",
+    "slug": "wikidata-q62108",
+    "name": "Gustav Heinrich Wiedemann",
+    "birth_date": "1826-10-02",
+    "born": "1826",
+    "died": "1899",
+    "dates": "1826\u20131899",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Wiedemann%201860ca%20Basel.jpg",
+    "bio": "German physicist (1826\u20131899)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Heinrich_Wiedemann"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q62108"
+      }
+    ]
+  },
+  {
+    "qid": "Q60579",
+    "slug": "wikidata-q60579",
+    "name": "Moritz von Jacobi",
+    "birth_date": "1801-09-21",
+    "born": "1801",
+    "died": "1874",
+    "dates": "1801\u20131874",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hermann%20von%20Jacobi%201856%20%281%29.jpg",
+    "bio": "German-Russian engineer and physicist (1801\u20131874)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Moritz_von_Jacobi"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q60579"
       }
     ],
-    "contribution": "Notable work includes The Origin of continents and oceans."
+    "contribution": "Notable work includes electric motor."
   },
   {
-    "qid": "Q76797",
-    "slug": "wikidata-q76797",
-    "name": "Johannes Hans Daniel Jensen",
-    "birth_date": "1907-06-25",
-    "born": "1907",
-    "died": "1973",
-    "dates": "1907\u20131973",
+    "qid": "Q62891",
+    "slug": "wikidata-q62891",
+    "name": "Heike Kamerlingh Onnes",
+    "birth_date": "1853-09-21",
+    "born": "1853",
+    "died": "1926",
+    "dates": "1853\u20131926",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Hans%20Daniel%20Jensen%20%281907%E2%80%931973%29.jpg",
-    "bio": "German nuclear physicist (1907\u20131973)",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kamerlingh%20portret.jpg",
+    "bio": "Dutch physicist, Nobel prize winner (1853-1926)",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/J._Hans_D._Jensen"
+        "url": "https://en.wikipedia.org/wiki/Heike_Kamerlingh_Onnes"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76797"
+        "url": "http://www.wikidata.org/entity/Q62891"
       }
-    ]
+    ],
+    "contribution": "Notable work includes superconductivity."
   },
   {
-    "qid": "Q65825",
-    "slug": "wikidata-q65825",
-    "name": "Richard Mollier",
-    "birth_date": "1863-11-30",
-    "born": "1863",
-    "died": "1935",
-    "dates": "1863\u20131935",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Mollier%20%281%29.jpg",
-    "bio": "German physicist (1863\u20131935)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Richard_Mollier"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q65825"
-      }
-    ]
-  },
-  {
-    "qid": "Q824855",
-    "slug": "wikidata-q824855",
-    "name": "Bernhard Caesar Einstein",
-    "birth_date": "1930-07-10",
-    "born": "1930",
-    "died": "2008",
-    "dates": "1930\u20132008",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Einstein.jpg",
-    "bio": "American physicist (1930-2008)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Bernhard_Einstein"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q824855"
-      }
-    ]
-  },
-  {
-    "qid": "Q68533",
-    "slug": "wikidata-q68533",
-    "name": "Arthur Korn",
-    "birth_date": "1870-05-20",
-    "born": "1870",
-    "died": "1945",
-    "dates": "1870\u20131945",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Korn.jpg",
-    "bio": "German physicist and mathematician (1870\u20131945)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Arthur_Korn"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q68533"
-      }
-    ]
-  },
-  {
-    "qid": "Q824499",
-    "slug": "wikidata-q824499",
-    "name": "Berndt Mueller",
-    "birth_date": "1950-02-08",
-    "born": "1950",
+    "qid": "Q202138",
+    "slug": "wikidata-q202138",
+    "name": "Daniel C. Tsui",
+    "birth_date": "1939-02-28",
+    "born": "1939",
     "died": "",
-    "dates": "1950",
+    "dates": "1939",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/BerndtDiractPortrait32.jpg",
-    "bio": "German physicist",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20C.%20Tsui%2C%201999%2C%20Princeton%20%28cropped%29.jpg",
+    "bio": "Chinese-American physicist, Nobel laureate",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Berndt_M%C3%BCller"
+        "url": "https://en.wikipedia.org/wiki/Daniel_C._Tsui"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q824499"
+        "url": "http://www.wikidata.org/entity/Q202138"
       }
     ]
   },
   {
-    "qid": "Q792109",
-    "slug": "wikidata-q792109",
-    "name": "Axel Freimuth",
-    "birth_date": "1957-10-27",
-    "born": "1957",
+    "qid": "Q310759",
+    "slug": "wikidata-q310759",
+    "name": "Henry Moseley",
+    "birth_date": "1888-11-23",
+    "born": "1888",
+    "died": "1915",
+    "dates": "1888\u20131915",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Moseley%20%281887-1915%29.jpg",
+    "bio": "English physicist",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Henry_Moseley"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q310759"
+      }
+    ]
+  },
+  {
+    "qid": "Q60347",
+    "slug": "wikidata-q60347",
+    "name": "Walter H. Schottky",
+    "birth_date": "1886-07-23",
+    "born": "1886",
+    "died": "1976",
+    "dates": "1886\u20131976",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Hermann%20Schottky%20%281886-1976%29.jpg",
+    "bio": "German physicist (1886\u20131976)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Walter_Schottky"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q60347"
+      }
+    ]
+  },
+  {
+    "qid": "Q40262",
+    "slug": "wikidata-q40262",
+    "name": "David Gross",
+    "birth_date": "1941-02-19",
+    "born": "1941",
     "died": "",
-    "dates": "1957",
+    "dates": "1941",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ausstellungser%C3%B6ffnung%20%E2%80%9EParallelUNIversum-%21%20K%C3%B6ln%20und%20seine%20Universit%C3%A4t%20seit%201919%E2%80%9C-8953.jpg",
-    "bio": "German physicist",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Gross%20LANL.jpg",
+    "bio": "American particle physicist and string theorist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Axel_Freimuth"
+        "url": "https://en.wikipedia.org/wiki/David_Gross"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q792109"
-      }
-    ]
-  },
-  {
-    "qid": "Q822820",
-    "slug": "wikidata-q822820",
-    "name": "Bernard d'Espagnat",
-    "birth_date": "1921-08-22",
-    "born": "1921",
-    "died": "2015",
-    "dates": "1921\u20132015",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20D%27Espagnat.jpg",
-    "bio": "French physicist and philosopher (1921-2015)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Bernard_d%27Espagnat"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q822820"
+        "url": "http://www.wikidata.org/entity/Q40262"
       }
     ]
   },
@@ -2395,429 +2773,92 @@
     "contribution": "Notable work includes natural radioactivity."
   },
   {
-    "qid": "Q76687",
-    "slug": "wikidata-q76687",
-    "name": "Georg Bednorz",
-    "birth_date": "1950-05-16",
-    "born": "1950",
+    "qid": "Q40102",
+    "slug": "wikidata-q40102",
+    "name": "Danielle Fong",
+    "birth_date": "1987-10-30",
+    "born": "1987",
     "died": "",
-    "dates": "1950",
+    "dates": "1987",
     "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/8th%20Silesian%20Science%20Festival%2C%20Johannes%20Georg%20Bednorz%2C%20KsP%20709%2C%2009.12.2024.jpg",
-    "bio": "physicist",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Danielle-fong.jpeg",
+    "bio": "Canadian entrepreneur, computer scientist and physicist",
     "citations": [
       {
         "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Georg_Bednorz"
+        "url": "https://en.wikipedia.org/wiki/Danielle_Fong"
       },
       {
         "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76687"
+        "url": "http://www.wikidata.org/entity/Q40102"
+      }
+    ]
+  },
+  {
+    "qid": "Q198109",
+    "slug": "wikidata-q198109",
+    "name": "Zhu Guangya",
+    "birth_date": "1924-12-25",
+    "born": "1924",
+    "died": "2011",
+    "dates": "1924\u20132011",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%B1%E5%85%89%E4%BA%9E%E5%BC%B5%E6%96%87%E8%A3%95%E6%A5%8A%E6%8C%AF%E5%AF%A7%E6%9D%8E%E6%94%BF%E9%81%93.jpg",
+    "bio": "Chinese nuclear physicist (1924-2011)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Zhu_Guangya"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q198109"
+      }
+    ]
+  },
+  {
+    "qid": "Q62463",
+    "slug": "wikidata-q62463",
+    "name": "Georg Hermann Quincke",
+    "birth_date": "1834-11-19",
+    "born": "1834",
+    "died": "1924",
+    "dates": "1834\u20131924",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Georg%20quincke.jpg",
+    "bio": "German physicist (1834\u20131924)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Georg_Hermann_Quincke"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q62463"
+      }
+    ]
+  },
+  {
+    "qid": "Q310757",
+    "slug": "wikidata-q310757",
+    "name": "Ru\u0111er Josip Bo\u0161kovi\u0107",
+    "birth_date": "1711-05-18",
+    "born": "1711",
+    "died": "1787",
+    "dates": "1711\u20131787",
+    "field": "Physics",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rudjer%20Boskovic.jpg",
+    "bio": "Croat physicist (1711\u20131787)",
+    "citations": [
+      {
+        "title": "Wikipedia biography",
+        "url": "https://en.wikipedia.org/wiki/Roger_Joseph_Boscovich"
+      },
+      {
+        "title": "Wikidata record",
+        "url": "http://www.wikidata.org/entity/Q310757"
       }
     ],
-    "contribution": "Notable work includes high temperature superconductor."
-  },
-  {
-    "qid": "Q410",
-    "slug": "wikidata-q410",
-    "name": "Carl Sagan",
-    "birth_date": "1934-11-09",
-    "born": "1934",
-    "died": "1996",
-    "dates": "1934\u20131996",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20Planetary%20Society.JPG",
-    "bio": "American astrophysicist, cosmologist and author (1934\u20131996)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q410"
-      }
-    ],
-    "contribution": "Notable work includes The Demon-Haunted World."
-  },
-  {
-    "qid": "Q68510",
-    "slug": "wikidata-q68510",
-    "name": "Max Steenbeck",
-    "birth_date": "1904-03-21",
-    "born": "1904",
-    "died": "1981",
-    "dates": "1904\u20131981",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-J0312-0025-001%2C%20Berlin%2C%2022.%20DDR-Staatsratsitzung.jpg",
-    "bio": "German physicist (1904\u20131981)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Max_Steenbeck"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q68510"
-      }
-    ]
-  },
-  {
-    "qid": "Q41688",
-    "slug": "wikidata-q41688",
-    "name": "Hendrik Lorentz",
-    "birth_date": "1853-07-18",
-    "born": "1853",
-    "died": "1928",
-    "dates": "1853\u20131928",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/H%20A%20Lorentz%20%28Nobel%29.jpg",
-    "bio": "Dutch physicist (1853\u20131928)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hendrik_Lorentz"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q41688"
-      }
-    ],
-    "contribution": "Notable work includes Tauc\u2013Lorentz model."
-  },
-  {
-    "qid": "Q842456",
-    "slug": "wikidata-q842456",
-    "name": "Hu Ning",
-    "birth_date": "1916-02-11",
-    "born": "1916",
-    "died": "1997",
-    "dates": "1916\u20131997",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hu%20Ning.jpg",
-    "bio": "Chinese theoretical physicist (1916\u20131997)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Hu_Ning"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q842456"
-      }
-    ]
-  },
-  {
-    "qid": "Q61045",
-    "slug": "wikidata-q61045",
-    "name": "David J. Wineland",
-    "birth_date": "1944-02-24",
-    "born": "1944",
-    "died": "",
-    "dates": "1944",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Wineland%202008.jpg",
-    "bio": "American physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/David_J._Wineland"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q61045"
-      }
-    ]
-  },
-  {
-    "qid": "Q71023",
-    "slug": "wikidata-q71023",
-    "name": "Alfred Kastler",
-    "birth_date": "1902-05-03",
-    "born": "1902",
-    "died": "1984",
-    "dates": "1902\u20131984",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kastler.jpg",
-    "bio": "French physicist (1902\u20131984)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Alfred_Kastler"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q71023"
-      }
-    ],
-    "contribution": "Notable work includes optical pumping."
-  },
-  {
-    "qid": "Q76707",
-    "slug": "wikidata-q76707",
-    "name": "Wilhelm Eduard Weber",
-    "birth_date": "1804-10-24",
-    "born": "1804",
-    "died": "1891",
-    "dates": "1804\u20131891",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Eduard%20Weber%20IIa.jpg",
-    "bio": "German physicist (1804\u20131891)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Wilhelm_Eduard_Weber"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76707"
-      }
-    ],
-    "contribution": "Notable work includes Weber electrodynamics."
-  },
-  {
-    "qid": "Q61090",
-    "slug": "wikidata-q61090",
-    "name": "Friedrich Kohlrausch",
-    "birth_date": "1840-10-14",
-    "born": "1840",
-    "died": "1910",
-    "dates": "1840\u20131910",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Kohlrausch.jpg",
-    "bio": "German physicist (1840-1910)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Friedrich_Kohlrausch_(physicist)"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q61090"
-      }
-    ]
-  },
-  {
-    "qid": "Q66885",
-    "slug": "wikidata-q66885",
-    "name": "Otto Lummer",
-    "birth_date": "1860-07-17",
-    "born": "1860",
-    "died": "1925",
-    "dates": "1860\u20131925",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Foto%2C%20Portr%C3%A4t%2C%20Otto%20Richard%20Lummer%20-%20Humboldt-Universit%C3%A4t%20zu%20Berlin.png",
-    "bio": "German physicist (1860\u20131925)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Otto_Lummer"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q66885"
-      }
-    ]
-  },
-  {
-    "qid": "Q76683",
-    "slug": "wikidata-q76683",
-    "name": "Ludwig Prandtl",
-    "birth_date": "1875-02-04",
-    "born": "1875",
-    "died": "1953",
-    "dates": "1875\u20131953",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Prandtl%20portrait.jpg",
-    "bio": "German physicist (1875-1953)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Ludwig_Prandtl"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76683"
-      }
-    ],
-    "contribution": "Notable work includes Prandtl-Nikuradse-Colebrook's formula."
-  },
-  {
-    "qid": "Q76602",
-    "slug": "wikidata-q76602",
-    "name": "Gerhard Herzberg",
-    "birth_date": "1904-12-25",
-    "born": "1904",
-    "died": "1999",
-    "dates": "1904\u20131999",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/24%20Tagung%201974%20Chemiker-%20Gerhard%20Herzberg%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20101112b.jpeg",
-    "bio": "German-Canadian physicist and physical chemist (1904-1999)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Gerhard_Herzberg"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q76602"
-      }
-    ]
-  },
-  {
-    "qid": "Q809560",
-    "slug": "wikidata-q809560",
-    "name": "Barton Zwiebach",
-    "birth_date": "1954-10-04",
-    "born": "1954",
-    "died": "",
-    "dates": "1954",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barton-zwiebach-crop.JPG",
-    "bio": "Peruvian theoretical physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Barton_Zwiebach"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q809560"
-      }
-    ]
-  },
-  {
-    "qid": "Q999471",
-    "slug": "wikidata-q999471",
-    "name": "Jean Baptiste Le Roy",
-    "birth_date": "1720-08-15",
-    "born": "1720",
-    "died": "1800",
-    "dates": "1720\u20131800",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Encyclop%C3%A9die%20-%20Le%20Roy%20-%20Coup%20foudroyant%2C%20p337.jpg",
-    "bio": "French physicist and chemist (1720-1800)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Le_Roy"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q999471"
-      }
-    ]
-  },
-  {
-    "qid": "Q68488",
-    "slug": "wikidata-q68488",
-    "name": "G\u00fcnther Landgraf",
-    "birth_date": "1928-09-14",
-    "born": "1928",
-    "died": "2006",
-    "dates": "1928\u20132006",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guenther%20Landgraf.jpg",
-    "bio": "German physicist (1928\u20132006)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/G%C3%BCnther_Landgraf"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q68488"
-      }
-    ]
-  },
-  {
-    "qid": "Q805673",
-    "slug": "wikidata-q805673",
-    "name": "Balthasar van der Pol",
-    "birth_date": "1889-01-27",
-    "born": "1889",
-    "died": "1959",
-    "dates": "1889\u20131959",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20Dr.%20B.%20van%20der%20Pol%2C%201939.jpg",
-    "bio": "Dutch physicist (1889-1959)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Balthasar_van_der_Pol"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q805673"
-      }
-    ],
-    "contribution": "Notable work includes Van der Pol oscillator."
-  },
-  {
-    "qid": "Q1000934",
-    "slug": "wikidata-q1000934",
-    "name": "Charles Lauritsen",
-    "birth_date": "1892-04-04",
-    "born": "1892",
-    "died": "1968",
-    "dates": "1892\u20131968",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Lauritsen%20ID%20badge.png",
-    "bio": "Danish-born American nuclear physicist (1892\u20131968)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Charles_Lauritsen"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q1000934"
-      }
-    ]
-  },
-  {
-    "qid": "Q61735",
-    "slug": "wikidata-q61735",
-    "name": "Rudolf Peierls",
-    "birth_date": "1907-06-05",
-    "born": "1907",
-    "died": "1995",
-    "dates": "1907\u20131995",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peierls%2CRudolf%201966%20G%C3%B6ttingen.jpg",
-    "bio": "German-born British physicist",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/Rudolf_Peierls"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q61735"
-      }
-    ],
-    "contribution": "Notable work includes Boltzmann\u2013Peierls equation."
-  },
-  {
-    "qid": "Q66527",
-    "slug": "wikidata-q66527",
-    "name": "August Toepler",
-    "birth_date": "1836-09-07",
-    "born": "1836",
-    "died": "1912",
-    "dates": "1836\u20131912",
-    "field": "Physics",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DD-PhysikC-Toepler-Relief.jpg",
-    "bio": "German physicist (1836\u20131912)",
-    "citations": [
-      {
-        "title": "Wikipedia biography",
-        "url": "https://en.wikipedia.org/wiki/August_Toepler"
-      },
-      {
-        "title": "Wikidata record",
-        "url": "http://www.wikidata.org/entity/Q66527"
-      }
-    ]
+    "contribution": "Notable work includes De litteraria expeditione per Pontificiam ditionem ad dimetiendos duos meridiani gradus et corrigendam mappam geographicam."
   }
 ]

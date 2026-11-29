@@ -41,8 +41,43 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-11-28T09:09:26.642677+00:00",
+  "updated_at": "2026-11-29T09:04:31.180832+00:00",
   "items": [
+    {
+      "title": "Operator-verified benchmarking of 27 physics-informed extreme learning machine variants across diverse partial differential equations",
+      "url": "https://www.nature.com/articles/s41598-026-82031-6",
+      "source": "Nature Physics",
+      "date": "29 Nov 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
+    {
+      "title": "Proximity-induced self-spin-orbit torque in graphene on magnetic CDW 1T-TaS2 monolayer",
+      "url": "https://www.nature.com/articles/s41699-026-00750-w",
+      "source": "Nature Physics",
+      "date": "29 Nov 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
+    {
+      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+      "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+      "source": "Phys.org",
+      "date": "28 Nov 2026",
+      "abstract": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth."
+    },
+    {
+      "title": "Why squeezing a rock can pull it apart",
+      "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+      "source": "Phys.org",
+      "date": "28 Nov 2026",
+      "abstract": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear."
+    },
+    {
+      "title": "A hybrid physics-informed neural network and homotopy analysis method framework for solving foam drainage and Fokker\u2013Planck equations",
+      "url": "https://www.nature.com/articles/s41598-026-81879-y",
+      "source": "Nature Physics",
+      "date": "28 Nov 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
     {
       "title": "New research establishes fundamental complexity limit for quantum circuit optimization",
       "url": "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html",
@@ -91,41 +126,6 @@
       "source": "Nature Journal",
       "date": "27 Nov 2026",
       "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/s41586-026-11411-9 Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat"
-    },
-    {
-      "title": "Want your research cited in patents? Publishing open access increases your chances",
-      "url": "https://www.nature.com/articles/d41586-026-03754-0",
-      "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03754-0 Studies are more likely to be cited in patents if they are freely available \u2014 legitimately or otherwise \u2014 researchers have found."
-    },
-    {
-      "title": "Postcards from your graves",
-      "url": "https://www.nature.com/articles/d41586-026-03523-z",
-      "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03523-z A disastrous outcome."
-    },
-    {
-      "title": "Why the incoming US Congress should ban the development of self-improving AI",
-      "url": "https://www.nature.com/articles/d41586-026-03849-8",
-      "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03849-8 Voters are demanding greater control over this new technology. Political leaders must respond by keeping humans in charge of AI development."
-    },
-    {
-      "title": "Editorial Expression of Concern: Dual control of nuclear EIN3 by bifurcate MAPK cascades in C 2 H 4 signalling",
-      "url": "https://www.nature.com/articles/s41586-026-11475-7",
-      "source": "Nature Journal",
-      "date": "26 Nov 2026",
-      "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/s41586-026-11475-7 Editorial Expression of Concern: Dual control of nuclear EIN3 by bifurcate MAPK cascades in C 2 H 4 signalling"
-    },
-    {
-      "title": "Chromosome \u2018glue\u2019 could boost fertility by stabilizing ageing eggs",
-      "url": "https://www.nature.com/articles/d41586-026-03874-7",
-      "source": "Nature Journal",
-      "date": "26 Nov 2026",
-      "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03874-7 A system tested in mice mimics a protein that declines with age and could help to improve fertility treatments in future."
     }
   ]
 }
