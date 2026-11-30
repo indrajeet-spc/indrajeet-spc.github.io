@@ -41,8 +41,29 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-11-29T09:04:31.180832+00:00",
+  "updated_at": "2026-11-30T10:14:25.943961+00:00",
   "items": [
+    {
+      "title": "The Moon needs its own official time: scientists can\u2019t agree on what it should be",
+      "url": "https://www.nature.com/articles/d41586-026-03889-0",
+      "source": "Nature Journal",
+      "date": "30 Nov 2026",
+      "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03889-0 Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it."
+    },
+    {
+      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+      "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+      "source": "Phys.org",
+      "date": "29 Nov 2026",
+      "abstract": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in th..."
+    },
+    {
+      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+      "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+      "source": "Phys.org",
+      "date": "29 Nov 2026",
+      "abstract": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quan..."
+    },
     {
       "title": "Operator-verified benchmarking of 27 physics-informed extreme learning machine variants across diverse partial differential equations",
       "url": "https://www.nature.com/articles/s41598-026-82031-6",
@@ -105,27 +126,6 @@
       "source": "Nature Journal",
       "date": "27 Nov 2026",
       "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-x Wernicke\u2019s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task."
-    },
-    {
-      "title": "Life-saving cancer drug pumped out by a plant",
-      "url": "https://www.nature.com/articles/d41586-026-03801-w",
-      "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03801-w In a proof-of-concept study, scientists have coaxed a tobacco-related plant to synthesize the chemotherapy drug paclitaxel."
-    },
-    {
-      "title": "Audio long read: The world\u2019s most precious brain samples \u2014 and what they teach us about being human",
-      "url": "https://www.nature.com/articles/d41586-026-03900-8",
-      "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8 Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment."
-    },
-    {
-      "title": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-      "url": "https://www.nature.com/articles/s41586-026-11411-9",
-      "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/s41586-026-11411-9 Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat"
     }
   ]
 }
