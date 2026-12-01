@@ -41,91 +41,91 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-11-30T10:14:25.943961+00:00",
+  "updated_at": "2026-12-01T17:48:05.576002+00:00",
   "items": [
     {
-      "title": "The Moon needs its own official time: scientists can\u2019t agree on what it should be",
-      "url": "https://www.nature.com/articles/d41586-026-03889-0",
+      "title": "Sound intuition: How the brain uses familiar sound patterns to make sense of unseen events",
+      "url": "https://phys.org/news/2026-12-intuition-brain-familiar-patterns-unseen.html",
+      "source": "Phys.org",
+      "date": "01 Dec 2026",
+      "abstract": "When you hear an unexpected thump from another room, you might have a good idea of what's happened, even without looking. A ball bounced against the wall sounds different from a plate falling to the floor, and it's not hard to tell which is which. You can probably even guess at the size of the ball."
+    },
+    {
+      "title": "Dark matter could have its own periodic table",
+      "url": "https://phys.org/news/2026-11-dark-periodic-table.html",
+      "source": "Phys.org",
+      "date": "01 Dec 2026",
+      "abstract": "Dark matter is thought to make up around 85% of all the matter in the universe, but its true nature still eludes astronomers after decades of searching. One possible answer comes from the \"Mirror Twin Higgs\" model. Originally suggested to explain why the Higgs boson is so much lighter than theorists..."
+    },
+    {
+      "title": "Protected areas must take future ecosystem change into account",
+      "url": "https://www.nature.com/articles/d41586-026-03909-z",
       "source": "Nature Journal",
-      "date": "30 Nov 2026",
-      "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03889-0 Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it."
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-z Protected areas must take future ecosystem change into account"
     },
     {
-      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
-      "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-      "source": "Phys.org",
-      "date": "29 Nov 2026",
-      "abstract": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in th..."
-    },
-    {
-      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
-      "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-      "source": "Phys.org",
-      "date": "29 Nov 2026",
-      "abstract": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quan..."
-    },
-    {
-      "title": "Operator-verified benchmarking of 27 physics-informed extreme learning machine variants across diverse partial differential equations",
-      "url": "https://www.nature.com/articles/s41598-026-82031-6",
-      "source": "Nature Physics",
-      "date": "29 Nov 2026",
-      "abstract": "Abstract unavailable. Open the full article for details."
-    },
-    {
-      "title": "Proximity-induced self-spin-orbit torque in graphene on magnetic CDW 1T-TaS2 monolayer",
-      "url": "https://www.nature.com/articles/s41699-026-00750-w",
-      "source": "Nature Physics",
-      "date": "29 Nov 2026",
-      "abstract": "Abstract unavailable. Open the full article for details."
-    },
-    {
-      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
-      "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
-      "source": "Phys.org",
-      "date": "28 Nov 2026",
-      "abstract": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth."
-    },
-    {
-      "title": "Why squeezing a rock can pull it apart",
-      "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
-      "source": "Phys.org",
-      "date": "28 Nov 2026",
-      "abstract": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear."
-    },
-    {
-      "title": "A hybrid physics-informed neural network and homotopy analysis method framework for solving foam drainage and Fokker\u2013Planck equations",
-      "url": "https://www.nature.com/articles/s41598-026-81879-y",
-      "source": "Nature Physics",
-      "date": "28 Nov 2026",
-      "abstract": "Abstract unavailable. Open the full article for details."
-    },
-    {
-      "title": "New research establishes fundamental complexity limit for quantum circuit optimization",
-      "url": "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html",
-      "source": "Phys.org",
-      "date": "27 Nov 2026",
-      "abstract": "Quantum circuit optimization is an important research area, as the computational resources required to execute quantum algorithms remain a major challenge. In particular, two-qubit operations are generally associated with higher error rates than single-qubit gates on current quantum hardware, making..."
-    },
-    {
-      "title": "ATLAS finds hints of the hidden structure of the vacuum",
-      "url": "https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html",
-      "source": "Phys.org",
-      "date": "27 Nov 2026",
-      "abstract": "Researchers at the University of Bonn, together with colleagues from Oxford and Prague, played a leading role in analyzing particle collisions at CERN's Large Hadron Collider. The ATLAS Collaboration observed more proton collisions with the particle pattern it was looking for than expected. This cou..."
-    },
-    {
-      "title": "The haunting loveliness of boglands: Books in brief",
-      "url": "https://www.nature.com/articles/d41586-026-03885-4",
+      "title": "Researchers need more transparency on philanthropic commitments",
+      "url": "https://www.nature.com/articles/d41586-026-03911-5",
       "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03885-4 Andrew Robinson reviews five of the best science picks."
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5 Researchers need more transparency on philanthropic commitments"
     },
     {
-      "title": "Brain area\u2019s mysterious role in speech decoded at last",
-      "url": "https://www.nature.com/articles/d41586-026-03800-x",
+      "title": "Warning: this product contains fluorocarbons",
+      "url": "https://www.nature.com/articles/d41586-026-03726-4",
       "source": "Nature Journal",
-      "date": "27 Nov 2026",
-      "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-x Wernicke\u2019s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task."
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4 The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature\u2019s archive."
+    },
+    {
+      "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+      "url": "https://www.nature.com/articles/s41586-026-11486-4",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4 Hole- and electron-doped infinite-layer cuprate superconductors"
+    },
+    {
+      "title": "AI could broaden the search for Nobel-worthy science",
+      "url": "https://www.nature.com/articles/d41586-026-03908-0",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0 AI could broaden the search for Nobel-worthy science"
+    },
+    {
+      "title": "Regulators must keep testing AI systems even after initial release",
+      "url": "https://www.nature.com/articles/d41586-026-03910-6",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6 Regulators must keep testing AI systems even after initial release"
+    },
+    {
+      "title": "Anthropic releases quantum code-breaking algorithm \u2014 but the Internet is safe for now",
+      "url": "https://www.nature.com/articles/d41586-026-03913-3",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03913-3 The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today\u2019s capabilities."
+    },
+    {
+      "title": "Chinese scientists are flocking home: the transition isn\u2019t always easy",
+      "url": "https://www.nature.com/articles/d41586-026-03880-9",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9 Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change."
+    },
+    {
+      "title": "What universities owe the academics they once needed",
+      "url": "https://www.nature.com/articles/d41586-026-03848-9",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03848-9 Universities are changing what they value faster than employees can adapt. Support for career transitions is needed."
+    },
+    {
+      "title": "Brain cells for hire: scientists are using computers that run on human neurons",
+      "url": "https://www.nature.com/articles/d41586-026-03514-0",
+      "source": "Nature Journal",
+      "date": "01 Dec 2026",
+      "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers."
     }
   ]
 }
