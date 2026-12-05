@@ -41,8 +41,43 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-04T02:19:45.499039+00:00",
+  "updated_at": "2026-12-05T09:30:38.374303+00:00",
   "items": [
+    {
+      "title": "Flexible motion of bacteriophage tail fibers modulates infection",
+      "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
+      "source": "Phys.org",
+      "date": "04 Dec 2026",
+      "abstract": "Bacteriophages, which selectively infect bacteria, are attracting increasing interest as a promising therapeutic approach to overcome multidrug-resistant bacterial pathogens. As part of an international collaboration, a research team led by associate professor Hiroki Konno and Soma Yamamoto (a maste..."
+    },
+    {
+      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+      "url": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+      "source": "Phys.org",
+      "date": "04 Dec 2026",
+      "abstract": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances."
+    },
+    {
+      "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
+      "url": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
+      "source": "Phys.org",
+      "date": "04 Dec 2026",
+      "abstract": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no mat..."
+    },
+    {
+      "title": "New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations",
+      "url": "https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html",
+      "source": "Phys.org",
+      "date": "04 Dec 2026",
+      "abstract": "While preparing his lecture notes, Farshid Jafarpour stumbled upon something he had long taken for granted. But this time, he began to question it. He soon realized that an assumption he had been teaching his students was wrong. He waited until the end of the semester, put his findings on paper and..."
+    },
+    {
+      "title": "Random thermal fluctuations can enhance superconductivity, theoretical study finds",
+      "url": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html",
+      "source": "Phys.org",
+      "date": "04 Dec 2026",
+      "abstract": "Random thermal fluctuations\u2014the disorderly motion of atoms and molecules\u2014do not necessarily disrupt an ordered quantum state such as superconductivity and may even enhance it. Researchers at Heidelberg University and ETH Zurich (Switzerland) have demonstrated this in a theoretical study published in..."
+    },
     {
       "title": "Tiny liquid-filled 'blisters' give atom-thin channels a form of ionic memory",
       "url": "https://phys.org/news/2026-12-tiny-liquid-blisters-atom-thin.html",
@@ -51,81 +86,46 @@
       "abstract": "Researchers from the National Graphene Institute have directly observed the physical mechanism behind memory behavior in two-dimensional nanochannels, showing that tiny mechanical deformations can control how ions flow through them. The findings could help researchers better understand and design io..."
     },
     {
-      "title": "Turning chaos into order: A new route to self-assembling smart materials",
-      "url": "https://phys.org/news/2026-12-chaos-route-smart-materials.html",
-      "source": "Phys.org",
-      "date": "03 Dec 2026",
-      "abstract": "Researchers from Ko\u00e7 University and the University of Edinburgh have discovered that chaotic fluid motion, rather than simply disrupting structures, can drive soft particles to spontaneously assemble into stable, densely packed clusters. Published in Nature Communications, the study identifies a new..."
-    },
-    {
-      "title": "Researchers engineer giant atom that reshapes how light and matter interact",
-      "url": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
-      "source": "Phys.org",
-      "date": "03 Dec 2026",
-      "abstract": "Researchers at EPFL have demonstrated the first \"giant atom\" in a controlled light environment, opening new possibilities for quantum simulation, quantum communication and the study of complex light-matter interactions."
-    },
-    {
-      "title": "Breaking the intensity barrier for heavy-ion beams",
-      "url": "https://phys.org/news/2026-12-intensity-barrier-heavy-ion.html",
-      "source": "Phys.org",
-      "date": "03 Dec 2026",
-      "abstract": "One of the biggest challenges in building a heavy-ion accelerator is that ions of heavy atoms are packed with positive charges. They're the nuclei of atoms\u2014just protons and neutrons\u2014with all their negatively charged electrons stripped away. Without the electrons, those positively charged ions want t..."
-    },
-    {
-      "title": "Scientists demonstrate elusive rarefaction shock waves that were predicted more than 80 years ago",
-      "url": "https://phys.org/news/2026-12-scientists-elusive-rarefaction-years.html",
-      "source": "Phys.org",
-      "date": "03 Dec 2026",
-      "abstract": "Compression shock waves are a well-known physical phenomenon. Put simply, they involve a sudden, sharp increase in pressure. They occur, for example, around the nose and along the leading edges of the wings of a supersonic aircraft such as the Concorde. Because the aircraft travels faster than sound..."
-    },
-    {
-      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-      "url": "https://www.nature.com/articles/s41586-026-11476-6",
+      "title": "Author Correction: Delayed electron\u2013hole recombination in a pseudo-direct semiconductor",
+      "url": "https://www.nature.com/articles/s41586-026-11503-6",
       "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults"
+      "date": "04 Dec 2026",
+      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron\u2013hole recombination in a pseudo-direct semiconductor"
     },
     {
-      "title": "A drug to help keep common breast tumours at bay",
-      "url": "https://www.nature.com/articles/d41586-026-03902-6",
+      "title": "What\u2019s going on with AI and Internet encryption?",
+      "url": "https://www.nature.com/articles/d41586-026-03989-x",
       "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth."
+      "date": "04 Dec 2026",
+      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography."
     },
     {
-      "title": "Photochemical isomerization of alkyl pyridines",
-      "url": "https://www.nature.com/articles/s41586-026-11500-9",
+      "title": "A rare runaway pulsar hurtles away from home",
+      "url": "https://www.nature.com/articles/d41586-026-03915-1",
       "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines"
+      "date": "04 Dec 2026",
+      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat \u2014 and earned the nickname Speedy."
     },
     {
-      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "title": "\u2018Exciting times\u2019: stem-cell treatments for heart failure show promise",
+      "url": "https://www.nature.com/articles/d41586-026-03930-2",
       "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems."
+      "date": "04 Dec 2026",
+      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up."
     },
     {
-      "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
-      "url": "https://www.nature.com/articles/d41586-026-03893-4",
+      "title": "Why AI alone can\u2019t end language inequality in science",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
       "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology."
+      "date": "04 Dec 2026",
+      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it."
     },
     {
-      "title": "Meet the moth with a magnificent moustache \u2014 November\u2019s best science images",
-      "url": "https://www.nature.com/articles/d41586-026-03794-6",
+      "title": "What the world\u2019s biggest AI research conference reveals about the future of the field",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
       "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6 The month\u2019s sharpest science shots, selected by Nature\u2019s photo team."
-    },
-    {
-      "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
-      "url": "https://www.nature.com/articles/d41586-026-03969-1",
-      "source": "Nature Journal",
-      "date": "03 Dec 2026",
-      "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03969-1 US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals."
+      "date": "04 Dec 2026",
+      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared."
     }
   ]
 }
