@@ -41,8 +41,15 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-05T09:30:38.374303+00:00",
+  "updated_at": "2026-12-06T09:11:19.730638+00:00",
   "items": [
+    {
+      "title": "OpenAI claims another maths breakthrough as Poincar\u00e9 conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "source": "Nature Journal",
+      "date": "05 Dec 2026",
+      "abstract": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified."
+    },
     {
       "title": "Flexible motion of bacteriophage tail fibers modulates infection",
       "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
@@ -119,13 +126,6 @@
       "source": "Nature Journal",
       "date": "04 Dec 2026",
       "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it."
-    },
-    {
-      "title": "What the world\u2019s biggest AI research conference reveals about the future of the field",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "source": "Nature Journal",
-      "date": "04 Dec 2026",
-      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared."
     }
   ]
 }
