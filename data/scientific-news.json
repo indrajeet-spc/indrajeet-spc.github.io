@@ -41,8 +41,22 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-06T09:11:19.730638+00:00",
+  "updated_at": "2026-12-07T10:13:32.202672+00:00",
   "items": [
+    {
+      "title": "Physicists 'squeeze' the largest object yet into a near-quantum state",
+      "url": "https://phys.org/news/2026-12-physicists-largest-quantum-state.html",
+      "source": "Phys.org",
+      "date": "07 Dec 2026",
+      "abstract": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two? And at what point is an object more quant..."
+    },
+    {
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "source": "ScienceDaily",
+      "date": "06 Dec 2026",
+      "abstract": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the sam..."
+    },
     {
       "title": "OpenAI claims another maths breakthrough as Poincar\u00e9 conjecture falls to AI",
       "url": "https://www.nature.com/articles/d41586-026-03994-0",
@@ -112,20 +126,6 @@
       "source": "Nature Journal",
       "date": "04 Dec 2026",
       "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat \u2014 and earned the nickname Speedy."
-    },
-    {
-      "title": "\u2018Exciting times\u2019: stem-cell treatments for heart failure show promise",
-      "url": "https://www.nature.com/articles/d41586-026-03930-2",
-      "source": "Nature Journal",
-      "date": "04 Dec 2026",
-      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up."
-    },
-    {
-      "title": "Why AI alone can\u2019t end language inequality in science",
-      "url": "https://www.nature.com/articles/d41586-026-03959-3",
-      "source": "Nature Journal",
-      "date": "04 Dec 2026",
-      "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it."
     }
   ]
 }
