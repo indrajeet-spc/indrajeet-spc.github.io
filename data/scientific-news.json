@@ -41,91 +41,91 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-08T12:06:40.293957+00:00",
+  "updated_at": "2026-12-09T13:14:30.952831+00:00",
   "items": [
     {
-      "title": "Team builds ultrafast 'stopwatch' for particle detectors",
-      "url": "https://phys.org/news/2026-12-team-ultrafast-stopwatch-particle-detectors.html",
+      "title": "Using computer science to help predict the perfect pitch",
+      "url": "https://phys.org/news/2026-12-science-pitch.html",
       "source": "Phys.org",
-      "date": "08 Dec 2026",
-      "abstract": "Knowing the when and where of subatomic particle interactions inside a detector is essential for physicists to understand exactly what happened and what kind of particles were involved, and to tell one signal from another. Future high-energy physics experiments will require detectors that can track..."
+      "date": "09 Dec 2026",
+      "abstract": "Computer science graduate student Sreeya Batta's willingness to explore new fields took her, unexpectedly, onto the baseball field."
     },
     {
-      "title": "Unraveling the iridescence of peacock feathers: How genetics influence nanostructures",
-      "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
+      "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schr\u00f6dinger equation",
+      "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
       "source": "Phys.org",
-      "date": "08 Dec 2026",
-      "abstract": "The vibrant colors of birds are due to nanostructures in the feathers themselves\u2014that much is known. But how do genetic changes affect the formation of these nanostructures and produce such colorful splendor? A team of researchers at Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg (FAU) explored t..."
+      "date": "09 Dec 2026",
+      "abstract": "In a paper published in Physics of Fluids, M\u00e1ty\u00e1s Sz\u00fccs (BME, HUN-REN Wigner RCP) and P\u00e9ter V\u00e1n (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schr\u00f6dinger equation, can be derived..."
     },
     {
-      "title": "Research careers should extend beyond university walls",
-      "url": "https://www.nature.com/articles/d41586-026-04008-9",
+      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+      "source": "ScienceDaily",
+      "date": "09 Dec 2026",
+      "abstract": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more..."
+    },
+    {
+      "title": "The universe\u2019s ghostliest particles expose a hidden limit of quantum physics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "source": "ScienceDaily",
+      "date": "09 Dec 2026",
+      "abstract": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos p..."
+    },
+    {
+      "title": "Breakthrough \u2018metalens\u2019 tech could transform medicine \u2014 and your phone",
+      "url": "https://www.nature.com/articles/d41586-026-03962-8",
       "source": "Nature Journal",
-      "date": "08 Dec 2026",
-      "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04008-9 Research careers should extend beyond university walls"
+      "date": "09 Dec 2026",
+      "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging."
     },
     {
-      "title": "We should plan for the possibility of AI suffering",
-      "url": "https://www.nature.com/articles/d41586-026-04006-x",
+      "title": "AI\u2019s water use is colossal \u2014 scientists are now revealing just how big",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
       "source": "Nature Journal",
-      "date": "08 Dec 2026",
-      "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering"
+      "date": "09 Dec 2026",
+      "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase."
     },
     {
-      "title": "Clinical guidelines should flag pivotal trials",
-      "url": "https://www.nature.com/articles/d41586-026-04007-w",
-      "source": "Nature Journal",
-      "date": "08 Dec 2026",
-      "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04007-w Clinical guidelines should flag pivotal trials"
-    },
-    {
-      "title": "AI should free workers, not overburden them",
-      "url": "https://www.nature.com/articles/d41586-026-04005-y",
-      "source": "Nature Journal",
-      "date": "08 Dec 2026",
-      "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04005-y AI should free workers, not overburden them"
-    },
-    {
-      "title": "How to advance universal health coverage in the poorest countries",
-      "url": "https://www.nature.com/articles/d41586-026-03965-5",
-      "source": "Nature Journal",
-      "date": "08 Dec 2026",
-      "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries."
-    },
-    {
-      "title": "Accelerating extinction risk for reef-building corals",
-      "url": "https://www.nature.com/articles/d41586-026-03618-7",
-      "source": "Nature Journal",
-      "date": "08 Dec 2026",
-      "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03618-7 One-quarter of a century\u2019s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels."
-    },
-    {
-      "title": "Dual flat-band surface states in thick rhombohedral graphene",
-      "url": "https://www.nature.com/articles/s41567-026-03457-3",
+      "title": "Contribution of remote bands to orbital magnetization in twisted bilayer graphene",
+      "url": "https://www.nature.com/articles/s42005-026-02966-0",
       "source": "Nature Physics",
-      "date": "08 Dec 2026",
+      "date": "09 Dec 2026",
       "abstract": "Abstract unavailable. Open the full article for details."
     },
     {
-      "title": "Surface affairs in rhombohedral graphene",
-      "url": "https://www.nature.com/articles/s41567-026-03545-4",
+      "title": "Physics-guided hybrid Fourier neural operator for force-response field prediction of a machine-tool worktable",
+      "url": "https://www.nature.com/articles/s41598-026-83590-4",
       "source": "Nature Physics",
-      "date": "08 Dec 2026",
+      "date": "09 Dec 2026",
       "abstract": "Abstract unavailable. Open the full article for details."
     },
     {
-      "title": "NASA\u2019s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
       "source": "NASA News",
-      "date": "07 Dec 2026",
-      "abstract": "Explore Roman\u2019s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory\u2019s cosmic ecosystem with crisp detail."
+      "date": "08 Dec 2026",
+      "abstract": "The first vendors to work with NASA\u2019s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scien..."
     },
     {
-      "title": "NASA\u2019s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "title": "NASA\u2019s IMAP Reveals New Structures at Solar System\u2019s Edge",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
       "source": "NASA News",
-      "date": "07 Dec 2026",
-      "abstract": "A new image from NASA\u2019s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets."
+      "date": "08 Dec 2026",
+      "abstract": "Summary Results from the first six months of NASA\u2019s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere \u2014 the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and pa..."
+    },
+    {
+      "title": "Improved measurement of rare kaon decay at CERN",
+      "url": "https://phys.org/news/2026-12-rare-kaon-decay-cern.html",
+      "source": "Phys.org",
+      "date": "08 Dec 2026",
+      "abstract": "Kaons are particles made of a quark and an antiquark. They belong to a family called mesons and are produced in high-energy collisions, such as those at CERN. Because their behavior can be precisely predicted by the Standard Model, rare kaon decays offer a powerful probe of the foundations of partic..."
+    },
+    {
+      "title": "Making quantum calculations more precise\u2014without additional steps",
+      "url": "https://phys.org/news/2026-12-quantum-precise-additional.html",
+      "source": "Phys.org",
+      "date": "08 Dec 2026",
+      "abstract": "Imagine 100 people playing the telephone game. The first person whispers the message \"quantum superposition state\" into the second person's ear. Whatever reaches the last person will have very little to do with the original words."
     }
   ]
 }
