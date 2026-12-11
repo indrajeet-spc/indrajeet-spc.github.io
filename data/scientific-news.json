@@ -41,91 +41,91 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-10T15:43:10.238569+00:00",
+  "updated_at": "2026-12-11T16:52:06.462150+00:00",
   "items": [
+    {
+      "title": "Particle accelerator test points to simpler cooling for future machines",
+      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+      "source": "Phys.org",
+      "date": "11 Dec 2026",
+      "abstract": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and powerful research machines across the nation, from Virginia to California, and around..."
+    },
+    {
+      "title": "How humpback whales beat the heat in tropical waters",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "source": "Nature Journal",
+      "date": "11 Dec 2026",
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool."
+    },
+    {
+      "title": "Briefing Chat: Live from the world\u2019s biggest AI conference",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "source": "Nature Journal",
+      "date": "11 Dec 2026",
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates\u2019 hopes and fears for the future of AI research."
+    },
+    {
+      "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "source": "Nature Journal",
+      "date": "11 Dec 2026",
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics \u2014 but there will always be questions left to answer."
+    },
+    {
+      "title": "The last famous astronaut",
+      "url": "https://www.nature.com/articles/d41586-026-03530-0",
+      "source": "Nature Journal",
+      "date": "11 Dec 2026",
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check."
+    },
+    {
+      "title": "\u2018Almost all important scientific discoveries will involve AI\u2019: Anthropic co-founder on what\u2019s coming",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "source": "Nature Journal",
+      "date": "11 Dec 2026",
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic\u2019s chief scientist Jared Kaplan talks about the company\u2019s focus on biomedical research \u2014 and how the firm never planned to \u2018solve\u2019 mathematics."
+    },
+    {
+      "title": "Wafer-scale waveguide-integrated graphene optoelectronic mixers",
+      "url": "https://www.nature.com/articles/s41699-026-00760-8",
+      "source": "Nature Physics",
+      "date": "11 Dec 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
+    {
+      "title": "A common chemical mechanism helps explain why all living things give off heat",
+      "url": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
+      "source": "Phys.org",
+      "date": "10 Dec 2026",
+      "abstract": "All living things\u2014whether humans, other animals, plants or bacteria\u2014use a surprisingly large portion of their food to generate heat. In biophysical terms, that may seem inefficient at first glance: Heat is \"wasted\" energy that one does not get back. And unlike human beings, most organisms do not reg..."
+    },
+    {
+      "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
+      "url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "source": "Phys.org",
+      "date": "10 Dec 2026",
+      "abstract": "It sounds almost logically impossible: Electrons travel through an electron microscope and are used to create an image of an object that they have never come into contact with. At TU Wien, this feat has now been achieved with the help of a quantum physics trick."
+    },
+    {
+      "title": "A new protocol 'purifies' qubits to preserve their fragile states",
+      "url": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
+      "source": "Phys.org",
+      "date": "10 Dec 2026",
+      "abstract": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponen..."
+    },
+    {
+      "title": "How nature creates patterns that seem to defy Newton's third law",
+      "url": "https://phys.org/news/2026-12-nature-patterns-defy-newton-law.html",
+      "source": "Phys.org",
+      "date": "10 Dec 2026",
+      "abstract": "From the hexagonal cells of honeycombs to the spiraling scales of pinecones, nature is full of mesmerizing patterns that can be explained by math. But scientists have struggled to explain the complex patterns formed by moving groups of the same species, such as a flock of birds, a school of fish or..."
+    },
     {
       "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
       "url": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
       "source": "Phys.org",
       "date": "10 Dec 2026",
       "abstract": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions."
-    },
-    {
-      "title": "Integrated quantum memory crosses the 90% efficiency benchmark",
-      "url": "https://phys.org/news/2026-12-quantum-memory-efficiency-benchmark.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "Quantum technologies are systems that can process, store, gather or share information by leveraging quantum mechanical effects. Quantum computers and networks of connected quantum devices would greatly benefit from efficient quantum memories, systems that can reliably store quantum information and r..."
-    },
-    {
-      "title": "Crowding history controls collective mechanics and muscle formation in myoblasts",
-      "url": "https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "A research team led by Professor K Jimmy Hsia, now at the Eastern Institute of Technology (EIT), Ningbo, China, together with collaborators at Nanyang Technological University (NTU), Singapore, has shown that the mechanical and functional state of crowded cell layers depends not only on how densely..."
-    },
-    {
-      "title": "The maggot makes the Malbec",
-      "url": "https://www.nature.com/articles/d41586-026-03991-3",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show."
-    },
-    {
-      "title": "How to spot a sham scientific society \u2014 and protect your reputation",
-      "url": "https://www.nature.com/articles/d41586-026-03758-w",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled."
-    },
-    {
-      "title": "I work with an astronaut on Earth-bound research \u2014 perhaps you could, too",
-      "url": "https://www.nature.com/articles/d41586-026-04034-7",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them."
-    },
-    {
-      "title": "Know your Santa Claws from your ski jumps? Take Nature \u2019s festive science quiz",
-      "url": "https://www.nature.com/articles/d41586-026-03855-w",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!"
-    },
-    {
-      "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-      "url": "https://www.nature.com/articles/s41586-026-11471-x",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers"
-    },
-    {
-      "title": "New AlphaFold model maps hidden chemical signals in cells",
-      "url": "https://www.nature.com/articles/d41586-026-04042-7",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of \u2018kinase\u2019 enzymes and could be a component of a future virtual cell."
-    },
-    {
-      "title": "Author Correction: Food systems transformation would reshape global agriculture",
-      "url": "https://www.nature.com/articles/s41586-026-11529-w",
-      "source": "Nature Journal",
-      "date": "10 Dec 2026",
-      "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11529-w Author Correction: Food systems transformation would reshape global agriculture"
-    },
-    {
-      "title": "Predictive parametric inference of lithium-ion battery degradation trajectory through high-throughput physics-based simulation",
-      "url": "https://www.nature.com/articles/s41524-026-02421-2",
-      "source": "Nature Physics",
-      "date": "10 Dec 2026",
-      "abstract": "Abstract unavailable. Open the full article for details."
-    },
-    {
-      "title": "NASA\u2019s Chandra Confirms Record-Breaking Black Hole Pair",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "source": "NASA News",
-      "date": "09 Dec 2026",
-      "abstract": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA\u2019s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of a..."
     }
   ]
 }
