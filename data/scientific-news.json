@@ -41,14 +41,70 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-11T16:52:06.462150+00:00",
+  "updated_at": "2026-12-12T15:52:36.664388+00:00",
   "items": [
+    {
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "source": "ScienceDaily",
+      "date": "12 Dec 2026",
+      "abstract": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought predictio..."
+    },
+    {
+      "title": "US lawmakers block controversial White House science overhaul",
+      "url": "https://www.nature.com/articles/d41586-026-04068-x",
+      "source": "Nature Journal",
+      "date": "12 Dec 2026",
+      "abstract": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers\u2019 relief, extends a pause on the sweeping White House plan through March."
+    },
+    {
+      "title": "Memristive tabular variational autoencoder for compression of analog data in high energy physics",
+      "url": "https://www.nature.com/articles/s44335-026-00112-1",
+      "source": "Nature Physics",
+      "date": "12 Dec 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
+    {
+      "title": "Next-generation ALMA Band 6 receiver achieves first light",
+      "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+      "source": "Phys.org",
+      "date": "11 Dec 2026",
+      "abstract": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA antenna. The successful test marks a milestone for ALMA's Wideband Sensitivity Upgrade..."
+    },
+    {
+      "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin",
+      "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
+      "source": "Phys.org",
+      "date": "11 Dec 2026",
+      "abstract": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kelvin, its electrons begin to behave as tho..."
+    },
+    {
+      "title": "Chaotic quantum systems could make the most precise stopwatches",
+      "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+      "source": "Phys.org",
+      "date": "11 Dec 2026",
+      "abstract": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part\u2014a hallmark of quantum chaos. Even so, a small part of..."
+    },
+    {
+      "title": "Shifts in airflow sculpt dunes and skins in drying droplets",
+      "url": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
+      "source": "Phys.org",
+      "date": "11 Dec 2026",
+      "abstract": "A new study, published in Physical Review E, takes a closer look at how droplets dry up under airflow to better understand how airflow affects the distribution of particles and find ways to control that distribution."
+    },
     {
       "title": "Particle accelerator test points to simpler cooling for future machines",
       "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
       "source": "Phys.org",
       "date": "11 Dec 2026",
       "abstract": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and powerful research machines across the nation, from Virginia to California, and around..."
+    },
+    {
+      "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "url": "https://www.nature.com/articles/s41586-026-11528-x",
+      "source": "Nature Journal",
+      "date": "11 Dec 2026",
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide"
     },
     {
       "title": "How humpback whales beat the heat in tropical waters",
@@ -65,67 +121,11 @@
       "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates\u2019 hopes and fears for the future of AI research."
     },
     {
-      "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
-      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "title": "Surge in delayed grant renewals at NIH linked to political screening",
+      "url": "https://www.nature.com/articles/d41586-026-04062-3",
       "source": "Nature Journal",
       "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics \u2014 but there will always be questions left to answer."
-    },
-    {
-      "title": "The last famous astronaut",
-      "url": "https://www.nature.com/articles/d41586-026-03530-0",
-      "source": "Nature Journal",
-      "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check."
-    },
-    {
-      "title": "\u2018Almost all important scientific discoveries will involve AI\u2019: Anthropic co-founder on what\u2019s coming",
-      "url": "https://www.nature.com/articles/d41586-026-04061-4",
-      "source": "Nature Journal",
-      "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic\u2019s chief scientist Jared Kaplan talks about the company\u2019s focus on biomedical research \u2014 and how the firm never planned to \u2018solve\u2019 mathematics."
-    },
-    {
-      "title": "Wafer-scale waveguide-integrated graphene optoelectronic mixers",
-      "url": "https://www.nature.com/articles/s41699-026-00760-8",
-      "source": "Nature Physics",
-      "date": "11 Dec 2026",
-      "abstract": "Abstract unavailable. Open the full article for details."
-    },
-    {
-      "title": "A common chemical mechanism helps explain why all living things give off heat",
-      "url": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "All living things\u2014whether humans, other animals, plants or bacteria\u2014use a surprisingly large portion of their food to generate heat. In biophysical terms, that may seem inefficient at first glance: Heat is \"wasted\" energy that one does not get back. And unlike human beings, most organisms do not reg..."
-    },
-    {
-      "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
-      "url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "It sounds almost logically impossible: Electrons travel through an electron microscope and are used to create an image of an object that they have never come into contact with. At TU Wien, this feat has now been achieved with the help of a quantum physics trick."
-    },
-    {
-      "title": "A new protocol 'purifies' qubits to preserve their fragile states",
-      "url": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponen..."
-    },
-    {
-      "title": "How nature creates patterns that seem to defy Newton's third law",
-      "url": "https://phys.org/news/2026-12-nature-patterns-defy-newton-law.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "From the hexagonal cells of honeycombs to the spiraling scales of pinecones, nature is full of mesmerizing patterns that can be explained by math. But scientists have struggled to explain the complex patterns formed by moving groups of the same species, such as a flock of birds, a school of fish or..."
-    },
-    {
-      "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
-      "url": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
-      "source": "Phys.org",
-      "date": "10 Dec 2026",
-      "abstract": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions."
+      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically \u2018disfavoured\u2019 were twice as likely to be delayed as others."
     }
   ]
 }
