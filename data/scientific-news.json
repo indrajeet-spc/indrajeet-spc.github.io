@@ -41,8 +41,71 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-13T14:46:22.014687+00:00",
+  "updated_at": "2026-12-14T16:02:23.082957+00:00",
   "items": [
+    {
+      "title": "How milliseconds become decades: New model explains epigenetic aging",
+      "url": "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html",
+      "source": "Phys.org",
+      "date": "14 Dec 2026",
+      "abstract": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale."
+    },
+    {
+      "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+      "url": "https://www.nature.com/articles/s41586-026-11527-y",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep"
+    },
+    {
+      "title": "How the G20 can support disaster resilience",
+      "url": "https://www.nature.com/articles/d41586-026-04039-2",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities."
+    },
+    {
+      "title": "The best science images of 2026 \u2014 Nature \u2019s picks",
+      "url": "https://www.nature.com/articles/d41586-026-03984-2",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more."
+    },
+    {
+      "title": "Eat, shoot or leave: how should we handle invasive species?",
+      "url": "https://www.nature.com/articles/d41586-026-04037-4",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers."
+    },
+    {
+      "title": "\u2018Unplug\u2019 \u2014 the best way to resist the rise of the artificial state",
+      "url": "https://www.nature.com/articles/d41586-026-04038-3",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy."
+    },
+    {
+      "title": "Measles must be eradicated globally \u2014 country-wide eliminations are too fragile",
+      "url": "https://www.nature.com/articles/d41586-026-04033-8",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher."
+    },
+    {
+      "title": "Beyond Marie Sk\u0142odowska-Curie: women in science need more than one role model",
+      "url": "https://www.nature.com/articles/d41586-026-03458-5",
+      "source": "Nature Journal",
+      "date": "14 Dec 2026",
+      "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist\u2019s achievements are amazing. But why is she the only female scientist that many people can name?"
+    },
+    {
+      "title": "Tuning of electro-thermal coupling in Graphene Field Effect Transistors by 2D layers integration",
+      "url": "https://www.nature.com/articles/s41699-026-00763-5",
+      "source": "Nature Physics",
+      "date": "14 Dec 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
     {
       "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
@@ -58,74 +121,11 @@
       "abstract": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers\u2019 relief, extends a pause on the sweeping White House plan through March."
     },
     {
-      "title": "Memristive tabular variational autoencoder for compression of analog data in high energy physics",
-      "url": "https://www.nature.com/articles/s44335-026-00112-1",
-      "source": "Nature Physics",
-      "date": "12 Dec 2026",
-      "abstract": "Abstract unavailable. Open the full article for details."
-    },
-    {
       "title": "Next-generation ALMA Band 6 receiver achieves first light",
       "url": "https://phys.org/news/2026-12-generation-alma-band.html",
       "source": "Phys.org",
       "date": "11 Dec 2026",
       "abstract": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA antenna. The successful test marks a milestone for ALMA's Wideband Sensitivity Upgrade..."
-    },
-    {
-      "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin",
-      "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
-      "source": "Phys.org",
-      "date": "11 Dec 2026",
-      "abstract": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kelvin, its electrons begin to behave as tho..."
-    },
-    {
-      "title": "Chaotic quantum systems could make the most precise stopwatches",
-      "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
-      "source": "Phys.org",
-      "date": "11 Dec 2026",
-      "abstract": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part\u2014a hallmark of quantum chaos. Even so, a small part of..."
-    },
-    {
-      "title": "Shifts in airflow sculpt dunes and skins in drying droplets",
-      "url": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
-      "source": "Phys.org",
-      "date": "11 Dec 2026",
-      "abstract": "A new study, published in Physical Review E, takes a closer look at how droplets dry up under airflow to better understand how airflow affects the distribution of particles and find ways to control that distribution."
-    },
-    {
-      "title": "Particle accelerator test points to simpler cooling for future machines",
-      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-      "source": "Phys.org",
-      "date": "11 Dec 2026",
-      "abstract": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and powerful research machines across the nation, from Virginia to California, and around..."
-    },
-    {
-      "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-      "url": "https://www.nature.com/articles/s41586-026-11528-x",
-      "source": "Nature Journal",
-      "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide"
-    },
-    {
-      "title": "How humpback whales beat the heat in tropical waters",
-      "url": "https://www.nature.com/articles/d41586-026-03995-z",
-      "source": "Nature Journal",
-      "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool."
-    },
-    {
-      "title": "Briefing Chat: Live from the world\u2019s biggest AI conference",
-      "url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "source": "Nature Journal",
-      "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates\u2019 hopes and fears for the future of AI research."
-    },
-    {
-      "title": "Surge in delayed grant renewals at NIH linked to political screening",
-      "url": "https://www.nature.com/articles/d41586-026-04062-3",
-      "source": "Nature Journal",
-      "date": "11 Dec 2026",
-      "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically \u2018disfavoured\u2019 were twice as likely to be delayed as others."
     }
   ]
 }
