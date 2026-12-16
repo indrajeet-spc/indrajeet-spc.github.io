@@ -41,14 +41,70 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-15T20:40:51.634751+00:00",
+  "updated_at": "2026-12-16T12:43:11.446815+00:00",
   "items": [
+    {
+      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
+      "url": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+      "source": "Phys.org",
+      "date": "16 Dec 2026",
+      "abstract": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic transitio..."
+    },
+    {
+      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of \u03b1-RuCl 3",
+      "url": "https://www.nature.com/articles/s41586-026-11526-z",
+      "source": "Nature Journal",
+      "date": "16 Dec 2026",
+      "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of \u03b1-RuCl 3"
+    },
+    {
+      "title": "The UN loses a science-focused leader at a time of peril",
+      "url": "https://www.nature.com/articles/d41586-026-03982-4",
+      "source": "Nature Journal",
+      "date": "16 Dec 2026",
+      "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 Ant\u00f3nio Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December \u2014 at a point when countries are openly challenging the body\u2019s principles."
+    },
+    {
+      "title": "How the oil crisis is reshaping the electric-vehicle transition",
+      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "source": "Nature Journal",
+      "date": "16 Dec 2026",
+      "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04032-9 Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition."
+    },
+    {
+      "title": "The UN is in turmoil \u2014 here\u2019s how that could harm science",
+      "url": "https://www.nature.com/articles/d41586-026-04035-6",
+      "source": "Nature Journal",
+      "date": "16 Dec 2026",
+      "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration."
+    },
+    {
+      "title": "Physics-informed neural network modeling and Bernstein collocation analysis of fifth-order nonlinear viscoelastic flow models",
+      "url": "https://www.nature.com/articles/s41598-026-75792-7",
+      "source": "Nature Physics",
+      "date": "16 Dec 2026",
+      "abstract": "Abstract unavailable. Open the full article for details."
+    },
     {
       "title": "Hubble Reveals the Darker Side of Star Formation",
       "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
       "source": "NASA News",
       "date": "15 Dec 2026",
       "abstract": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula."
+    },
+    {
+      "title": "X-ray method reveals hidden defects in qubits",
+      "url": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+      "source": "Phys.org",
+      "date": "15 Dec 2026",
+      "abstract": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components\u2014qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory demonstrated a new method to investigate..."
+    },
+    {
+      "title": "Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process",
+      "url": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
+      "source": "Phys.org",
+      "date": "15 Dec 2026",
+      "abstract": "Exploring the origin of heavy elements in the universe is a central topic in nuclear astrophysics. The weak rapid neutron-capture process (weak r-process), first proposed about two decades ago, is the only known nucleosynthesis scenario that can explain the enhanced abundances of strontium, yttrium..."
     },
     {
       "title": "Desktop gyroscope brings Einstein's special relativity into the engineering classroom",
@@ -70,62 +126,6 @@
       "source": "Phys.org",
       "date": "15 Dec 2026",
       "abstract": "Mach waves are a major noise source in supersonic jets, but their formation and behavior are not fully understood. An Osaka Metropolitan University research team investigated the fundamental characteristics of Mach wave radiation through numerical simulations of compressible laminar jets subjected t..."
-    },
-    {
-      "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
-      "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
-      "source": "Phys.org",
-      "date": "15 Dec 2026",
-      "abstract": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur..."
-    },
-    {
-      "title": "A first-order polarization process as an alternative to antiferroelectricity",
-      "url": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
-      "source": "Phys.org",
-      "date": "15 Dec 2026",
-      "abstract": "A research team led by scientists from the Theoretical Materials Physics Group at the University of Li\u00e8ge has demonstrated that double hysteresis loops\u2014characteristic of antiferroelectric materials\u2014can also be achieved in a ferroelectric material, thanks to a mechanism inspired by magnetism, paving..."
-    },
-    {
-      "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
-      "url": "https://www.nature.com/articles/d41586-026-04088-7",
-      "source": "Nature Journal",
-      "date": "15 Dec 2026",
-      "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy"
-    },
-    {
-      "title": "Who gets trusted access to frontier AI during a disease outbreak?",
-      "url": "https://www.nature.com/articles/d41586-026-04086-9",
-      "source": "Nature Journal",
-      "date": "15 Dec 2026",
-      "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?"
-    },
-    {
-      "title": "Pay reviewers for quality, not just speed",
-      "url": "https://www.nature.com/articles/d41586-026-04089-6",
-      "source": "Nature Journal",
-      "date": "15 Dec 2026",
-      "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed"
-    },
-    {
-      "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
-      "url": "https://www.nature.com/articles/d41586-026-03728-2",
-      "source": "Nature Journal",
-      "date": "15 Dec 2026",
-      "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2 Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week\u2019s pick from the Nature archive."
-    },
-    {
-      "title": "AI data centres must account for seasonal water stress",
-      "url": "https://www.nature.com/articles/d41586-026-04087-8",
-      "source": "Nature Journal",
-      "date": "15 Dec 2026",
-      "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress"
-    },
-    {
-      "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
-      "url": "https://www.nature.com/articles/s41586-026-11525-0",
-      "source": "Nature Journal",
-      "date": "15 Dec 2026",
-      "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice"
     }
   ]
 }
