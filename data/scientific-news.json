@@ -41,8 +41,71 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-17T07:33:56.088341+00:00",
+  "updated_at": "2026-12-18T06:57:27.660632+00:00",
   "items": [
+    {
+      "title": "How swimming bacteria occupy confined spaces",
+      "url": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside."
+    },
+    {
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity\u2014also known as Einstein's theory of gravity\u2014and quantum mechanics. But because these theories have fundamentally different ways of desc..."
+    },
+    {
+      "title": "Extreme cold advance paves the way for interconnected quantum computers",
+      "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University o..."
+    },
+    {
+      "title": "Mimicking the sounds of the sea to send secret signals",
+      "url": "https://phys.org/news/2026-12-mimicking-sea-secret.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "For underwater communication, electromagnetic waves\u2014which are rapidly attenuated\u2014are typically replaced by acoustic waves. However, because of their artificial characteristics, conventional underwater acoustic communication signals are often detectable by\u2014and potentially hazardous to\u2014marine life."
+    },
+    {
+      "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
+      "url": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow, br..."
+    },
+    {
+      "title": "A century of quantum spin: From probing protons to searching for dark matter",
+      "url": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the jour..."
+    },
+    {
+      "title": "New research shows quantum contextuality on large scale",
+      "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assig..."
+    },
+    {
+      "title": "Could coral mucus be the secret to protecting reefs?",
+      "url": "https://phys.org/news/2026-12-coral-mucus-secret-reefs.html",
+      "source": "Phys.org",
+      "date": "17 Dec 2026",
+      "abstract": "Hawai\u02bbi's coral reefs face growing threats from warming oceans, pollution and disease. Understanding how corals naturally protect themselves could help scientists better understand their health and resilience."
+    },
+    {
+      "title": "A clever physics trick could capture the sunlight that solar panels miss",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+      "source": "ScienceDaily",
+      "date": "17 Dec 2026",
+      "abstract": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot conve..."
+    },
     {
       "title": "Peptide cuts weight and appetite \u2014 without side effects of GLP-1 drugs",
       "url": "https://www.nature.com/articles/d41586-026-04072-1",
@@ -51,81 +114,18 @@
       "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
     },
     {
-      "title": "Gene-editing animal study retracted following death of child",
-      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "title": "Naked mole rats can breathe through their skin",
+      "url": "https://www.nature.com/articles/d41586-026-04132-6",
       "source": "Nature Journal",
       "date": "17 Dec 2026",
-      "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died."
+      "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce."
     },
     {
-      "title": "NASA\u2019s Hubble Catches an Exploding Star",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "source": "NASA News",
-      "date": "16 Dec 2026",
-      "abstract": "This Hubble image builds on one of the mission\u2019s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant."
-    },
-    {
-      "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
-      "url": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the highest ever achieved. For the first time, continuous operation with an intense, broad-spectrum cold-neutron beam has been demonstrated over 60 days. SuperSUN rep..."
-    },
-    {
-      "title": "How static electricity makes surfaces less slippery",
-      "url": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "Rubbing surfaces together can generate static electricity: Think of what happens when you rub a balloon against your hair. One may wonder: Can the electricity generated by sliding surfaces also influence how easily they slide? In an article published in the journal Physical Review Letters, researche..."
-    },
-    {
-      "title": "Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement",
-      "url": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move\u2014pointing to a potential new target for cancer treatments."
-    },
-    {
-      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
-      "url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open question that researchers have pondered for decades. Now, simulations on the world's..."
-    },
-    {
-      "title": "Mastering the song of the saw: The topological localization of singing saws",
-      "url": "https://phys.org/news/2026-12-mastering-song-topological-localization.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "If you've considered picking up a musical instrument for your next hobby, a few ideas might've come to mind: guitar, piano, perhaps the violin. But in all likelihood, you probably weren't thinking about picking up a singing saw\u2014the popular vaudeville instrument played by drawing a violin bow against..."
-    },
-    {
-      "title": "Scientists clear up the twisted history of corkscrew light",
-      "url": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam\u2014the final step before embarking on a Ph.D. project\u2014he expected to hear a routine recitation of fundamental physics."
-    },
-    {
-      "title": "Rapid, automated cooling system speeds neutron experiments",
-      "url": "https://phys.org/news/2026-12-rapid-automated-cooling-neutron.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Georgia Tech, working in collaboration with Advanced Cooling Technologies (ACT), have demonstrated an automated cooling system at the Spallation Neutron Source (SNS) that cools vacuum furnaces in about the same a..."
-    },
-    {
-      "title": "Acoustics can help reduce subjectivity in figure skating",
-      "url": "https://phys.org/news/2026-12-acoustics-subjectivity-figure-skating.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "Judging figure skaters is subjective. At the end of a skater's program, their score consists of a performance score and a technical score\u2014but even the technical score, a breakdown of how the skater performed elements like jumps, spins and turns, is the result of a human process."
-    },
-    {
-      "title": "Brainless but coordinated: How bacterial flagella synchronize",
-      "url": "https://phys.org/news/2026-12-brainless-bacterial-flagella-synchronize.html",
-      "source": "Phys.org",
-      "date": "16 Dec 2026",
-      "abstract": "Fireflies flash in unison, schools of fish move seemingly as one unit and flocks of geese fly in formation\u2014striking examples of coordinated motion are all around us in nature. Even many species of bacteria\u2014despite having no nervous system\u2014swim by bundling their flagella together."
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "source": "Nature Journal",
+      "date": "17 Dec 2026",
+      "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-x Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen."
     }
   ]
 }
