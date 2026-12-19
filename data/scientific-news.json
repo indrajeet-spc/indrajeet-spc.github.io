@@ -41,91 +41,91 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-18T06:57:27.660632+00:00",
+  "updated_at": "2026-12-19T06:42:40.534317+00:00",
   "items": [
     {
-      "title": "How swimming bacteria occupy confined spaces",
-      "url": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+      "title": "NASA\u2019s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "source": "NASA News",
+      "date": "18 Dec 2026",
+      "abstract": "Science instruments for NASA\u2019s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn\u2019s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat..."
+    },
+    {
+      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside."
+      "date": "18 Dec 2026",
+      "abstract": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new review..."
     },
     {
-      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-      "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
+      "url": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity\u2014also known as Einstein's theory of gravity\u2014and quantum mechanics. But because these theories have fundamentally different ways of desc..."
+      "date": "18 Dec 2026",
+      "abstract": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at near-absolute-zero temperatures, the research opens the door to future studies of hybri..."
     },
     {
-      "title": "Extreme cold advance paves the way for interconnected quantum computers",
-      "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "title": "Reading hidden polarization patterns with quantum light",
+      "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University o..."
+      "date": "18 Dec 2026",
+      "abstract": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary lig..."
     },
     {
-      "title": "Mimicking the sounds of the sea to send secret signals",
-      "url": "https://phys.org/news/2026-12-mimicking-sea-secret.html",
+      "title": "To speed up muons, scientists have to make them sluggish first",
+      "url": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "For underwater communication, electromagnetic waves\u2014which are rapidly attenuated\u2014are typically replaced by acoustic waves. However, because of their artificial characteristics, conventional underwater acoustic communication signals are often detectable by\u2014and potentially hazardous to\u2014marine life."
+      "date": "18 Dec 2026",
+      "abstract": "Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accelerator at the Japan Proton Accelerator Complex (J-PARC). Curiously, this process begins by making the muons ultra slow, to the point that they can be lost to de..."
     },
     {
-      "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
-      "url": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
+      "title": "Your cells coordinate using 'handshakes,' model suggests",
+      "url": "https://phys.org/news/2026-12-cells-handshakes.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow, br..."
+      "date": "18 Dec 2026",
+      "abstract": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\""
     },
     {
-      "title": "A century of quantum spin: From probing protons to searching for dark matter",
-      "url": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
+      "title": "Physics explains how breast tumors develop over years",
+      "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the jour..."
+      "date": "18 Dec 2026",
+      "abstract": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical model..."
     },
     {
-      "title": "New research shows quantum contextuality on large scale",
-      "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+      "title": "Physicists discover a new way to control nuclear spins in silicon",
+      "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assig..."
+      "date": "18 Dec 2026",
+      "abstract": "Researchers at the University of Rochester have found a new way to make qubits\u2014the building blocks of quantum computers\u2014work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnet..."
     },
     {
-      "title": "Could coral mucus be the secret to protecting reefs?",
-      "url": "https://phys.org/news/2026-12-coral-mucus-secret-reefs.html",
+      "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
+      "url": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
       "source": "Phys.org",
-      "date": "17 Dec 2026",
-      "abstract": "Hawai\u02bbi's coral reefs face growing threats from warming oceans, pollution and disease. Understanding how corals naturally protect themselves could help scientists better understand their health and resilience."
+      "date": "18 Dec 2026",
+      "abstract": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key component is a specially designed wide-angle deceleration lens that reduces electron k..."
     },
     {
-      "title": "A clever physics trick could capture the sunlight that solar panels miss",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
-      "source": "ScienceDaily",
-      "date": "17 Dec 2026",
-      "abstract": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot conve..."
-    },
-    {
-      "title": "Peptide cuts weight and appetite \u2014 without side effects of GLP-1 drugs",
-      "url": "https://www.nature.com/articles/d41586-026-04072-1",
+      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "url": "https://www.nature.com/articles/s41586-026-11216-w",
       "source": "Nature Journal",
-      "date": "17 Dec 2026",
-      "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
+      "date": "18 Dec 2026",
+      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria"
     },
     {
-      "title": "Naked mole rats can breathe through their skin",
-      "url": "https://www.nature.com/articles/d41586-026-04132-6",
+      "title": "Magical leaves and dug-up poetry: Books in brief",
+      "url": "https://www.nature.com/articles/d41586-026-04046-3",
       "source": "Nature Journal",
-      "date": "17 Dec 2026",
-      "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce."
+      "date": "18 Dec 2026",
+      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks."
     },
     {
-      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
-      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "url": "https://www.nature.com/articles/s41586-026-11410-w",
       "source": "Nature Journal",
-      "date": "17 Dec 2026",
-      "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-x Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen."
+      "date": "18 Dec 2026",
+      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene"
     }
   ]
 }
