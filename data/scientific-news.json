@@ -41,8 +41,36 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-19T06:42:40.534317+00:00",
+  "updated_at": "2026-12-20T06:51:17.313655+00:00",
   "items": [
+    {
+      "title": "Researchers develop new ways to understand binding in complex proteins",
+      "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
+      "source": "Phys.org",
+      "date": "20 Dec 2026",
+      "abstract": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Mart\u00ed recently published a paper in Biophysical Jou..."
+    },
+    {
+      "title": "Protein self-assembly offers clues to how neurons build their synapses",
+      "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+      "source": "Phys.org",
+      "date": "19 Dec 2026",
+      "abstract": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next."
+    },
+    {
+      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+      "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+      "source": "Phys.org",
+      "date": "19 Dec 2026",
+      "abstract": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wroc\u0142aw University of Science and Technology and from research centers in M\u00fcnster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic..."
+    },
+    {
+      "title": "100 Years of Attenborough: a festive song by Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "source": "Nature Journal",
+      "date": "19 Dec 2026",
+      "abstract": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist."
+    },
     {
       "title": "NASA\u2019s Dragonfly Gears Up to Probe Titan, Element by Element",
       "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
@@ -98,34 +126,6 @@
       "source": "Phys.org",
       "date": "18 Dec 2026",
       "abstract": "Researchers at the University of Rochester have found a new way to make qubits\u2014the building blocks of quantum computers\u2014work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnet..."
-    },
-    {
-      "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
-      "url": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key component is a specially designed wide-angle deceleration lens that reduces electron k..."
-    },
-    {
-      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-      "url": "https://www.nature.com/articles/s41586-026-11216-w",
-      "source": "Nature Journal",
-      "date": "18 Dec 2026",
-      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria"
-    },
-    {
-      "title": "Magical leaves and dug-up poetry: Books in brief",
-      "url": "https://www.nature.com/articles/d41586-026-04046-3",
-      "source": "Nature Journal",
-      "date": "18 Dec 2026",
-      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks."
-    },
-    {
-      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
-      "url": "https://www.nature.com/articles/s41586-026-11410-w",
-      "source": "Nature Journal",
-      "date": "18 Dec 2026",
-      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene"
     }
   ]
 }
