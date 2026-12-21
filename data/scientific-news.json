@@ -41,8 +41,22 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-20T06:51:17.313655+00:00",
+  "updated_at": "2026-12-21T07:37:33.587029+00:00",
   "items": [
+    {
+      "title": "A Dutch train platform reveals the physics of waiting",
+      "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
+      "source": "Phys.org",
+      "date": "21 Dec 2026",
+      "abstract": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a caf\u00e9 and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and others..."
+    },
+    {
+      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+      "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+      "source": "Phys.org",
+      "date": "20 Dec 2026",
+      "abstract": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid wast..."
+    },
     {
       "title": "Researchers develop new ways to understand binding in complex proteins",
       "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
@@ -112,20 +126,6 @@
       "source": "Phys.org",
       "date": "18 Dec 2026",
       "abstract": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\""
-    },
-    {
-      "title": "Physics explains how breast tumors develop over years",
-      "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical model..."
-    },
-    {
-      "title": "Physicists discover a new way to control nuclear spins in silicon",
-      "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "Researchers at the University of Rochester have found a new way to make qubits\u2014the building blocks of quantum computers\u2014work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnet..."
     }
   ]
 }
