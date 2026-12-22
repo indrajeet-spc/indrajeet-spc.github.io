@@ -41,8 +41,43 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-21T07:37:33.587029+00:00",
+  "updated_at": "2026-12-22T07:45:43.474687+00:00",
   "items": [
+    {
+      "title": "Noise is the hidden ingredient that makes living crystals ripple",
+      "url": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
+      "source": "Phys.org",
+      "date": "21 Dec 2026",
+      "abstract": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties like the way vibrations and sound waves travel through living matter."
+    },
+    {
+      "title": "Protein-driven heat response in plants could bolster crop production",
+      "url": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "source": "Phys.org",
+      "date": "21 Dec 2026",
+      "abstract": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condensation with the heat stress response."
+    },
+    {
+      "title": "How a zebrafish egg forms its first two cells without splitting the yolk",
+      "url": "https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html",
+      "source": "Phys.org",
+      "date": "21 Dec 2026",
+      "abstract": "Unlike mammalian egg cells, a zebrafish egg is made up of a large yolk mass topped by a small cap of cytoplasm\u2014the source of the future organism. How this cell cap carries out its first division was not previously understood from a mechanical perspective. Researchers at the Institute of Science and..."
+    },
+    {
+      "title": "A protein in nerve cells bends the rules of bundling",
+      "url": "https://phys.org/news/2026-12-protein-nerve-cells-bundling.html",
+      "source": "Phys.org",
+      "date": "21 Dec 2026",
+      "abstract": "You know the old trick\u2014a single twig breaks, but a bundle of twigs is strong. It turns out that our nerve cells use a similar idea, with a clever twist. In a paper published on Nov. 11 in Biomacromolecules, researchers from Japan found that a protein called TRIM46 can both bundle microtubules\u2014tiny f..."
+    },
+    {
+      "title": "Can we scan the inside of a proton? A mathematical approach inspired by medical imaging",
+      "url": "https://phys.org/news/2026-12-scan-proton-mathematical-approach-medical.html",
+      "source": "Phys.org",
+      "date": "21 Dec 2026",
+      "abstract": "The inside of a proton is a crowded place. In addition to the two up quarks and one down quark that give it its identity, it holds a restless sea of quark\u2013antiquark pairs and the gluons that bind everything together. Physicists describe this crowd with parton distribution functions, or PDFs. For eac..."
+    },
     {
       "title": "A Dutch train platform reveals the physics of waiting",
       "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
@@ -51,81 +86,46 @@
       "abstract": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a caf\u00e9 and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and others..."
     },
     {
-      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
-      "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
-      "source": "Phys.org",
-      "date": "20 Dec 2026",
-      "abstract": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid wast..."
-    },
-    {
-      "title": "Researchers develop new ways to understand binding in complex proteins",
-      "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
-      "source": "Phys.org",
-      "date": "20 Dec 2026",
-      "abstract": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Mart\u00ed recently published a paper in Biophysical Jou..."
-    },
-    {
-      "title": "Protein self-assembly offers clues to how neurons build their synapses",
-      "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
-      "source": "Phys.org",
-      "date": "19 Dec 2026",
-      "abstract": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next."
-    },
-    {
-      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-      "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
-      "source": "Phys.org",
-      "date": "19 Dec 2026",
-      "abstract": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wroc\u0142aw University of Science and Technology and from research centers in M\u00fcnster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic..."
-    },
-    {
-      "title": "100 Years of Attenborough: a festive song by Nature",
-      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+      "url": "https://www.nature.com/articles/s41586-026-11555-8",
       "source": "Nature Journal",
-      "date": "19 Dec 2026",
-      "abstract": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist."
+      "date": "21 Dec 2026",
+      "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes"
     },
     {
-      "title": "NASA\u2019s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "source": "NASA News",
-      "date": "18 Dec 2026",
-      "abstract": "Science instruments for NASA\u2019s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn\u2019s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat..."
+      "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "url": "https://www.nature.com/articles/d41586-026-04166-w",
+      "source": "Nature Journal",
+      "date": "21 Dec 2026",
+      "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
     },
     {
-      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
-      "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new review..."
+      "title": "US NSF pushes for fast-track PhDs for science students",
+      "url": "https://www.nature.com/articles/d41586-026-04133-5",
+      "source": "Nature Journal",
+      "date": "21 Dec 2026",
+      "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster \u2014 but critics question the plan\u2019s viability."
     },
     {
-      "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
-      "url": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at near-absolute-zero temperatures, the research opens the door to future studies of hybri..."
+      "title": "How to spot the career wins sitting in your inbox",
+      "url": "https://www.nature.com/articles/d41586-026-03968-2",
+      "source": "Nature Journal",
+      "date": "21 Dec 2026",
+      "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here\u2019s how to find the important messages and make use of them."
     },
     {
-      "title": "Reading hidden polarization patterns with quantum light",
-      "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary lig..."
+      "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "url": "https://www.nature.com/articles/s41586-026-11551-y",
+      "source": "Nature Journal",
+      "date": "21 Dec 2026",
+      "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents"
     },
     {
-      "title": "To speed up muons, scientists have to make them sluggish first",
-      "url": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accelerator at the Japan Proton Accelerator Complex (J-PARC). Curiously, this process begins by making the muons ultra slow, to the point that they can be lost to de..."
-    },
-    {
-      "title": "Your cells coordinate using 'handshakes,' model suggests",
-      "url": "https://phys.org/news/2026-12-cells-handshakes.html",
-      "source": "Phys.org",
-      "date": "18 Dec 2026",
-      "abstract": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\""
+      "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "url": "https://www.nature.com/articles/d41586-026-04045-4",
+      "source": "Nature Journal",
+      "date": "21 Dec 2026",
+      "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI\u2019s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions."
     }
   ]
 }
