@@ -41,8 +41,43 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-24T07:41:31.820801+00:00",
+  "updated_at": "2026-12-25T07:53:40.315825+00:00",
   "items": [
+    {
+      "title": "NASA\u2019s Hubble Telescope Spots Host Star Stripping Planet\u2019s Atmosphere",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "source": "NASA News",
+      "date": "24 Dec 2026",
+      "abstract": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star\u2019s magnetic field."
+    },
+    {
+      "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+      "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "source": "Phys.org",
+      "date": "24 Dec 2026",
+      "abstract": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept..."
+    },
+    {
+      "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+      "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+      "source": "Phys.org",
+      "date": "24 Dec 2026",
+      "abstract": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic..."
+    },
+    {
+      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+      "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+      "source": "Phys.org",
+      "date": "24 Dec 2026",
+      "abstract": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment."
+    },
+    {
+      "title": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
+      "url": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html",
+      "source": "Phys.org",
+      "date": "24 Dec 2026",
+      "abstract": "Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge. One way to estimate these pressure di..."
+    },
     {
       "title": "Physicists use light to 'see' an atom, without actually illuminating it",
       "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
@@ -91,41 +126,6 @@
       "source": "Nature Journal",
       "date": "23 Dec 2026",
       "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics"
-    },
-    {
-      "title": "Defective human somitogenesis in the absence of HOX genes",
-      "url": "https://www.nature.com/articles/s41586-026-11564-7",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes"
-    },
-    {
-      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-      "url": "https://www.nature.com/articles/d41586-026-03609-8",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500\u201342,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800..."
-    },
-    {
-      "title": "Robotic telesurgery brings surgical expertise across continents",
-      "url": "https://www.nature.com/articles/d41586-026-03946-8",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after..."
-    },
-    {
-      "title": "Improving our historical record",
-      "url": "https://www.nature.com/articles/d41586-026-04093-w",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships."
-    },
-    {
-      "title": "Climate change is causing more clouds to form at night \u2014 amplifying global warming",
-      "url": "https://www.nature.com/articles/d41586-026-04180-y",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism."
     }
   ]
 }
