@@ -41,8 +41,15 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-25T07:53:40.315825+00:00",
+  "updated_at": "2026-12-26T07:36:30.480385+00:00",
   "items": [
+    {
+      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "source": "Phys.org",
+      "date": "25 Dec 2026",
+      "abstract": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, diff..."
+    },
     {
       "title": "NASA\u2019s Hubble Telescope Spots Host Star Stripping Planet\u2019s Atmosphere",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
@@ -114,18 +121,11 @@
       "abstract": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012."
     },
     {
-      "title": "Squeaky sneakers and a big Schr\u00f6dinger\u2019s cat \u2014 the Nature Podcast highlights of 2026",
-      "url": "https://www.nature.com/articles/d41586-026-03924-0",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months."
-    },
-    {
-      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "url": "https://www.nature.com/articles/s41586-026-11569-2",
-      "source": "Nature Journal",
-      "date": "23 Dec 2026",
-      "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics"
+      "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
+      "url": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
+      "source": "Phys.org",
+      "date": "22 Dec 2026",
+      "abstract": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of the nuclear structure properties of thorium-229. The team proposed a theoretical..."
     }
   ]
 }
