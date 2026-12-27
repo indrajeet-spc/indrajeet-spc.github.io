@@ -41,8 +41,15 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-26T07:36:30.480385+00:00",
+  "updated_at": "2026-12-27T07:34:37.733374+00:00",
   "items": [
+    {
+      "title": "Computer simulations challenge the idea that the womb is completely dark",
+      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+      "source": "Phys.org",
+      "date": "26 Dec 2026",
+      "abstract": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far."
+    },
     {
       "title": "Which molecular properties allow us to detect smells? It depends on the smell",
       "url": "https://phys.org/news/2026-12-molecular-properties.html",
@@ -119,13 +126,6 @@
       "source": "Phys.org",
       "date": "23 Dec 2026",
       "abstract": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012."
-    },
-    {
-      "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
-      "url": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
-      "source": "Phys.org",
-      "date": "22 Dec 2026",
-      "abstract": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of the nuclear structure properties of thorium-229. The team proposed a theoretical..."
     }
   ]
 }
