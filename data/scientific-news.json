@@ -41,8 +41,43 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-28T08:34:20.982212+00:00",
+  "updated_at": "2026-12-29T08:39:55.628540+00:00",
   "items": [
+    {
+      "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+      "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+      "source": "Phys.org",
+      "date": "28 Dec 2026",
+      "abstract": "Applying a weak magnetic field to an atomically thin layer of moir\u00e9 quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong Ko..."
+    },
+    {
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+      "source": "Phys.org",
+      "date": "28 Dec 2026",
+      "abstract": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and collect..."
+    },
+    {
+      "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
+      "url": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
+      "source": "Phys.org",
+      "date": "28 Dec 2026",
+      "abstract": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A systematic review of 60 studies on scaffold-..."
+    },
+    {
+      "title": "Researchers propose a new method for detecting quantum coherence",
+      "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+      "source": "Phys.org",
+      "date": "28 Dec 2026",
+      "abstract": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validatin..."
+    },
+    {
+      "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
+      "url": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
+      "source": "Phys.org",
+      "date": "28 Dec 2026",
+      "abstract": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particl..."
+    },
     {
       "title": "Computer simulations challenge the idea that the womb is completely dark",
       "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
@@ -56,13 +91,6 @@
       "source": "Phys.org",
       "date": "25 Dec 2026",
       "abstract": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, diff..."
-    },
-    {
-      "title": "NASA\u2019s Hubble Telescope Spots Host Star Stripping Planet\u2019s Atmosphere",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "source": "NASA News",
-      "date": "24 Dec 2026",
-      "abstract": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star\u2019s magnetic field."
     },
     {
       "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
@@ -98,34 +126,6 @@
       "source": "Phys.org",
       "date": "23 Dec 2026",
       "abstract": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale."
-    },
-    {
-      "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
-      "url": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
-      "source": "Phys.org",
-      "date": "23 Dec 2026",
-      "abstract": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are stacked on top of each other, the way in which they are aligned can produce marke..."
-    },
-    {
-      "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-      "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-      "source": "Phys.org",
-      "date": "23 Dec 2026",
-      "abstract": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Th..."
-    },
-    {
-      "title": "Tiny quantum device turns hidden shifts in light into visible images",
-      "url": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
-      "source": "Phys.org",
-      "date": "23 Dec 2026",
-      "abstract": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can..."
-    },
-    {
-      "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
-      "url": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
-      "source": "Phys.org",
-      "date": "23 Dec 2026",
-      "abstract": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012."
     }
   ]
 }
