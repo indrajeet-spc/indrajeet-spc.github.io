@@ -41,8 +41,29 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-30T08:15:51.634098+00:00",
+  "updated_at": "2026-12-31T08:17:35.485070+00:00",
   "items": [
+    {
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+      "source": "Phys.org",
+      "date": "30 Dec 2026",
+      "abstract": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles."
+    },
+    {
+      "title": "A new family of exotic particles made entirely of charm quarks",
+      "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+      "source": "Phys.org",
+      "date": "30 Dec 2026",
+      "abstract": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles."
+    },
+    {
+      "title": "The anatomy of a simple splash of liquid",
+      "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+      "source": "Phys.org",
+      "date": "30 Dec 2026",
+      "abstract": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water."
+    },
     {
       "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
       "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
@@ -105,27 +126,6 @@
       "source": "Phys.org",
       "date": "24 Dec 2026",
       "abstract": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic..."
-    },
-    {
-      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-      "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-      "source": "Phys.org",
-      "date": "24 Dec 2026",
-      "abstract": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment."
-    },
-    {
-      "title": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
-      "url": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html",
-      "source": "Phys.org",
-      "date": "24 Dec 2026",
-      "abstract": "Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge. One way to estimate these pressure di..."
-    },
-    {
-      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
-      "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-      "source": "Phys.org",
-      "date": "23 Dec 2026",
-      "abstract": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale."
     }
   ]
 }
