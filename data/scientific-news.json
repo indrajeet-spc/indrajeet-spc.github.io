@@ -41,8 +41,15 @@
       "url": "https://theconversation.com/global/topics/science-and-technology-53.rss"
     }
   ],
-  "updated_at": "2026-12-31T08:17:35.485070+00:00",
+  "updated_at": "2027-01-01T08:43:53.218341+00:00",
   "items": [
+    {
+      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "source": "Phys.org",
+      "date": "31 Dec 2026",
+      "abstract": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments."
+    },
     {
       "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
       "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
@@ -119,13 +126,6 @@
       "source": "Phys.org",
       "date": "24 Dec 2026",
       "abstract": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept..."
-    },
-    {
-      "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
-      "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
-      "source": "Phys.org",
-      "date": "24 Dec 2026",
-      "abstract": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic..."
     }
   ]
 }
